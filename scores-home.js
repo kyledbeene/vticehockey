@@ -10,11 +10,23 @@ function updateCard(card, game, label, detail) {
   card.querySelector('div span:last-child').textContent = detail;
 }
 
+// Seasons are listed in season.json (newest first). See "Starting a new season" in the README.
+async function loadSeasonIds() {
+  try {
+    const response = await fetch('season.json', { cache: 'no-store' });
+    const { seasons } = await response.json();
+    if (seasons.length) return seasons;
+  } catch (error) {
+    console.info('season.json is not available.');
+  }
+  return ['2026-27'];
+}
+
 async function updateHomeScores() {
   if (!lastResultCard || !nextUpCard) return;
   try {
-    // Update this filename when a new season's games CSV is added.
-    const response = await fetch('games-2026-27.csv', { cache: 'no-store' });
+    const [season] = await loadSeasonIds();
+    const response = await fetch(`updates/d2/games-${season}.csv`, { cache: 'no-store' });
     if (!response.ok) throw new Error('Games file unavailable');
     const games = parseCsv(await response.text()).map(row => ({id:row[0], date:row[1], opponent:row[3], scores:[row[4],row[5]]}));
     const completed = games.filter(game => game.scores.every(score => score && score.toUpperCase() !== 'TBD'));
@@ -30,7 +42,7 @@ async function updateHomeScores() {
       lastResultCard.querySelector('div span:last-child').textContent = 'VIEW SCORES';
     }
     if (upcoming) updateCard(nextUpCard, upcoming, `VT vs. ${upcoming.opponent}`, upcoming.date);
-    else nextUpCard.querySelector('strong').textContent = 'Schedule complete';
+    else nextUpCard.querySelector('strong').textContent = games.length ? 'Schedule complete' : 'Schedule coming soon';
   } catch (error) {
     console.info('Homepage score cards will use their loading state until scores.html is available.');
   }

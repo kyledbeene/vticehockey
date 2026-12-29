@@ -1,5 +1,5 @@
 const repository = 'kyledbeene/vticehockey';
-const directory = 'game-notes';
+const directory = 'updates/d2/game-notes';
 const grid = document.querySelector('.notes-grid');
 function titleFromFilename(filename) { return filename.replace(/\.pdf$/i, '').replace(/^\d{4}-\d{2}-\d{2}-?/, '').replace(/[-_]/g, ' ').replace(/\b\w/g, letter => letter.toUpperCase()); }
 function dateFromFilename(filename) { const match = filename.match(/^(\d{4})-(\d{2})-(\d{2})/); return match ? new Date(`${match[1]}-${match[2]}-${match[3]}T12:00:00`).toLocaleDateString('en-US', {month:'short', day:'numeric', year:'numeric'}).toUpperCase() : 'GAME NOTES'; }

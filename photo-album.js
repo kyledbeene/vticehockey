@@ -35,7 +35,7 @@ async function downloadPhoto(button) {
 async function loadAlbumPhotos() {
 	if (!album) return;
 	try {
-		const response = await fetch(`https://api.github.com/repos/kyledbeene/vticehockey/contents/photos/${encodeURIComponent(album)}`);
+		const response = await fetch(`https://api.github.com/repos/kyledbeene/vticehockey/contents/updates/d2/photos/${encodeURIComponent(album)}`);
 		if (!response.ok) throw new Error('Album unavailable');
 		const files = await response.json();
 		const images = files.filter(file => file.type === 'file' && /\.(jpe?g|png|gif|webp)$/i.test(file.name));

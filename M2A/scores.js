@@ -4,10 +4,19 @@ function withViewTransition(update) {
   if (document.startViewTransition) document.startViewTransition(update);
   else update();
 }
-// Add a new entry at the top when a new season starts, and add a matching games-YYYY-YY.csv file.
-const gameSeasons = [
-  { id: '2026-27', label: '2026-27', file: 'games-2026-27.csv' }
-];
+// Seasons are listed in season.json (newest first). See "Starting a new season" in the README.
+async function loadSeasonIds() {
+  try {
+    const response = await fetch('../season.json', { cache: 'no-store' });
+    const { seasons } = await response.json();
+    if (seasons.length) return seasons;
+  } catch (error) {
+    console.info('season.json is not available.');
+  }
+  return ['2026-27'];
+}
+let gameSeasons = [];
+const gamesSeason = id => ({ id, label: id, file: `../updates/d3/games-${id}.csv` });
 const opponentLogoMap = {
   'app-state': 'school-logos/appst.png',
   'james-madison': 'school-logos/jmu.png',
@@ -65,9 +74,10 @@ async function loadGames(season) {
     const response = await fetch(season.file, {cache:'no-store'});
     if (!response.ok) throw new Error('Games file unavailable');
     const games = parseCsv(await response.text()).map(row => ({id:row[0], date:row[1], location:row[2], opponent:row[3], vt_score:row[4], opp_score:row[5], note:row[6] || ''}));
-    withViewTransition(() => { scoreGrid.innerHTML = games.map((game, index) => gameCard(game, index)).join(''); });
+    const cards = games.map((game, index) => gameCard(game, index)).join('');
+    withViewTransition(() => { scoreGrid.innerHTML = cards || '<p>The schedule is coming soon.</p>'; });
   } catch (error) {
-    console.info('Games CSV is not available; keeping the static score schedule.');
+    scoreGrid.innerHTML = '<p>Scores are not available right now. Please refresh in a moment.</p>';
   }
   document.querySelectorAll('[data-season-text]').forEach(el => { el.textContent = season.label; });
 }
@@ -82,5 +92,8 @@ function initSeasonSelect() {
   });
 }
 
-initSeasonSelect();
-loadGames(gameSeasons[0]);
+loadSeasonIds().then(ids => {
+  gameSeasons = ids.map(gamesSeason);
+  initSeasonSelect();
+  loadGames(gameSeasons[0]);
+});

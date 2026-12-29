@@ -2,6 +2,10 @@
 
 Use this guide to update the website through GitHub. The site reads these files and folders automatically after your changes are committed.
 
+## Where the weekly files are
+
+Everything you update during the season is in the `updates` folder. See `updates/README.md`.
+
 ## Before You Start
 
 1. Open the repository on GitHub: `kyledbeene/vticehockey`.
@@ -14,10 +18,10 @@ Keep existing file names, column headers, and formats exactly as shown. Use lowe
 
 ## Photos
 
-Create one folder inside `photos` for each game. Name the folder with the game's date and opponent:
+Create one folder inside `updates/d2/photos` for each game. Name the folder with the game's date and opponent:
 
 ```text
-photos/2026-09-12-unc/
+updates/d2/photos/2026-09-12-unc/
 ```
 
 Add the image files inside that folder. Supported formats are JPG, JPEG, PNG, GIF, and WEBP.
@@ -25,27 +29,27 @@ Add the image files inside that folder. Supported formats are JPG, JPEG, PNG, GI
 Example:
 
 ```text
-photos/
+updates/d2/photos/
 └── 2026-09-12-unc/
     ├── team-arrival.jpg
     ├── first-period.png
     └── celebration.webp
 ```
 
-Upload the folder and its images to GitHub. The Photos page creates the album automatically and displays the images in the folder. Do not put images directly in `photos` without a game folder.
+Upload the folder and its images to GitHub. The Photos page creates the album automatically and displays the images in the folder. Do not put images directly in `updates/d2/photos` without a game folder.
 
 ## Game Notes
 
-Export the game notes from Adobe as a PDF and add the PDF to the `game-notes` folder. Name it with the game date and opponent in lowercase hyphenated form:
+Export the game notes from Adobe as a PDF and add the PDF to the `updates/d2/game-notes` folder. Name it with the game date and opponent in lowercase hyphenated form:
 
 ```text
-game-notes/2026-09-11-nc-state.pdf
+updates/d2/game-notes/2026-09-11-nc-state.pdf
 ```
 
 The date must use `YYYY-MM-DD`, followed by the opponent name. For example:
 
 ```text
-game-notes/
+updates/d2/game-notes/
 ├── 2026-09-11-nc-state.pdf
 └── 2026-09-12-unc.pdf
 ```
@@ -54,7 +58,7 @@ After the PDF is committed, the Game Notes page finds it automatically, sorts no
 
 ## Scores
 
-Edit `games-2026-27.csv`. Do not edit the score cards in `scores.html`; those cards are fallback markup only.
+Edit `updates/d2/games-2026-27.csv`.
 
 Keep this header unchanged:
 
@@ -74,13 +78,13 @@ The columns are:
 id, date, location, opponent, Virginia Tech score, opponent score, note, puck drop time, highlights link
 ```
 
-`note`, `time` and `highlights` may be left empty, but keep their commas. D3 has its own file, `M2A/games-2026-27.csv`.
+`note`, `time` and `highlights` may be left empty, but keep their commas. D3 has its own file, `updates/d3/games-2026-27.csv`.
 
 Use `TBD` for a game that has not been played. Keep the existing `id`, date, location, and opponent unless the schedule itself needs to change. The Scores page, homepage result card, and Game Report matchup all use this file.
 
 ## Roster
 
-Edit `roster-2026-27.csv`. Keep this header unchanged:
+Edit `updates/d2/roster-2026-27.csv`. Keep this header unchanged:
 
 ```csv
 group,number,name,year,height,weight,shot,hometown
@@ -90,12 +94,12 @@ The `group` column must be `forwards`, `defensemen`, or `goalies`. Write height 
 
 ## Game Reports
 
-Add one Markdown file to `game-reports` for each completed game. The file name must exactly match the game's `id` in `games.csv`, followed by `.md`.
+Add one Markdown file to `updates/d2/game-reports` for each completed game. The file name must exactly match the game's `id` in `games.csv`, followed by `.md`.
 
 Example file:
 
 ```text
-game-reports/2026-09-11-nc-state.md
+updates/d2/game-reports/2026-09-11-nc-state.md
 ```
 
 Use this format:
@@ -114,7 +118,7 @@ Write the complete game recap here.
 Add scoring details here.
 ```
 
-The report page gets the matchup and score from `games-2026-27.csv`, and gets the title, summary, date, and recap from the Markdown file. Update the score in `games-2026-27.csv` separately; do not put the score in the report file as a replacement for the CSV score.
+The report page gets the matchup and score from `updates/d2/games-2026-27.csv`, and gets the title, summary, date, and recap from the Markdown file. Update the score in `updates/d2/games-2026-27.csv` separately; do not put the score in the report file as a replacement for the CSV score.
 
 ## The VT Hockey app
 
@@ -124,10 +128,10 @@ The app reads this website's files, so posting here updates the app too. No app 
 
 | To change | File for D2 | File for D3 |
 |---|---|---|
-| Game date, puck drop time, opponent, final score, highlights link | `games-2026-27.csv` | `M2A/games-2026-27.csv` |
-| Box score and recap (one file per game) | `game-reports/<game id>.md` | `M2A/game-reports/<game id>.md` |
-| Skater and goalie stats | `stats/skaters-2026-27.csv`, `stats/goalies-2026-27.csv` | `M2A/stats/skaters-2026-27.csv`, `M2A/stats/goalies-2026-27.csv` |
-| Sponsor banners (both teams) | `sponsors.csv` | |
+| Game date, puck drop time, opponent, final score, highlights link | `updates/d2/games-2026-27.csv` | `updates/d3/games-2026-27.csv` |
+| Box score and recap (one file per game) | `updates/d2/game-reports/<game id>.md` | `updates/d3/game-reports/<game id>.md` |
+| Skater and goalie stats | `updates/d2/skaters-2026-27.csv`, `updates/d2/goalies-2026-27.csv` | `updates/d3/skaters-2026-27.csv`, `updates/d3/goalies-2026-27.csv` |
+| Sponsor banners (both teams) | `updates/sponsors.csv` | |
 
 The **game id** is the first item on a game's line, for example `2027-01-15-ohio`.
 
@@ -142,7 +146,7 @@ id,date,location,opponent,vt_score,opp_score,note,time,highlights
 |---|---|
 | `id` | Starts with the game date as `YYYY-MM-DD`. **The app takes the game's date from here**, so if a game moves, change the id as well as `date` (and rename its report file). |
 | `date` | The game date, written the same way as the other lines in that file. |
-| `location` | `Home` or `Away`. |
+| `location` | `Home`, `Away` or `Neutral`. |
 | `opponent` | Team name. If it contains a comma, put it in quotes. |
 | `vt_score`, `opp_score` | `TBD` until the game is over, then the numbers. |
 | `note` | Optional, such as `OT loss`. Shows on the game page. |
@@ -153,7 +157,7 @@ Every line needs all nine columns. Leave an empty one blank but keep its comma.
 
 ### Adding a game time
 
-1. Open `games-2026-27.csv` (D2) or `M2A/games-2026-27.csv` (D3).
+1. Open `updates/d2/games-2026-27.csv` (D2) or `updates/d3/games-2026-27.csv` (D3).
 2. Find the game's line.
 3. Type the time in the second-to-last spot, just before the last comma.
 
@@ -212,7 +216,7 @@ cd ~/Desktop/vt-hockey-app/server && GAME_DATE=2027-01-15 npm run obs -- d2 --dr
 2027-01-15-ohio,1/15/27,Home,Ohio,5,2,,19:30,https://youtu.be/VIDEO_ID
 ```
 
-3. **Box score and recap:** create a file named with the game id, such as `game-reports/2027-01-15-ohio.md` (D3: in `M2A/game-reports/`). Until it exists the app says "Box score coming soon."
+3. **Box score and recap:** create a file named with the game id, such as `updates/d2/game-reports/2027-01-15-ohio.md` (D3: in `updates/d3/game-reports/`). Until it exists the app says "Box score coming soon."
 
 ```markdown
 ---
@@ -235,11 +239,10 @@ Write the recap here.
 - 1st, 12:04: VT goal
 ```
 
-The website's D3 report page still reads `game-reports`, not `M2A/game-reports`, so a D3 report currently shows in the app but not on the website.
 
 ### Sponsors
 
-To show a sponsor in the app, add `sponsors.csv` to the main folder. Images are paths in this repository or full web addresses, and links must start with `http`.
+To show a sponsor in the app, add `updates/sponsors.csv`. Images are paths in this repository or full web addresses, and links must start with `http`.
 
 ```csv
 name,image,link
@@ -248,7 +251,7 @@ Example Pizza,sponsors/example.png,https://example.com
 
 ### New season
 
-The app's file names are set in the app itself (`src/data.ts` and `server/obs-bridge.mjs`), so they need updating there too, followed by a new app release.
+The app and the game-day helper read `season.json` from this site, so no app update is needed. See "Starting a New Season" below.
 
 ### One-time setup
 
@@ -263,10 +266,10 @@ The full setup steps are in `server/README.md` in the app's project folder.
 
 ## Articles
 
-Add one Markdown file to the `news` folder. Use a date-based name with lowercase hyphens:
+Add one Markdown file to the `updates/news` folder. Use a date-based name with lowercase hyphens:
 
 ```text
-news/2026-09-12-season-opener.md
+updates/news/2026-09-12-season-opener.md
 ```
 
 Put the article information at the top between the two `---` lines:
@@ -299,15 +302,15 @@ After adding or editing a news Markdown file, regenerate the static news index f
 python3 generate-news-index.py
 ```
 
-Commit both the Markdown file and `news/news-index.json`. The home carousel and News page read this same-site index, so they do not depend on the GitHub API rate limit. Article pages load Markdown from the raw GitHub CDN.
+Commit both the Markdown file and `updates/news/news-index.json`. The home carousel and News page read this same-site index, so they do not depend on the GitHub API rate limit. Article pages load Markdown from the raw GitHub CDN.
 
 ## Stats
 
-Update the two CSV files in the `stats` folder:
+Update the two CSV files in the `updates/d2` folder:
 
 ```text
-stats/skaters-2026-27.csv
-stats/goalies-2026-27.csv
+updates/d2/skaters-2026-27.csv
+updates/d2/goalies-2026-27.csv
 ```
 
 You can edit them directly in GitHub or open them in Excel or Google Sheets. Keep the first row, column names, and column order unchanged. Edit the matching player's row and use `--` when a statistic is not available yet.
@@ -328,20 +331,30 @@ Goalie header and example row:
 
 After committing the files, refresh the Stats page. The page loads the latest CSV values automatically.
 
-## Starting a New Season
+## Starting a new season
 
-Scores, Roster, and Stats each have a Season dropdown and read from a CSV file named for that season, so a new season does not overwrite the old one:
+`season.json` lists the seasons, newest first. The website, the stats script and the VT Hockey app all read it, so one command moves everything over:
 
-1. Duplicate the current CSV file(s) and rename the copies with the new season, for example `games-2027-28.csv`, `roster-2027-28.csv`, `stats/skaters-2027-28.csv`, `stats/goalies-2027-28.csv`. Fill in the new data.
-2. Add a new entry to the top of the season list at the top of `scores.js`, `roster.js`, and `stats.js`, pointing to the new file name(s). The top entry becomes the default season shown on page load.
-3. Update the filename referenced in `scores-home.js` and `game-report.js` to the new season's games file, since the homepage cards and the game report page do not have a dropdown and always show the current season.
-4. Replace `schedule.jpg` with the new schedule graphic.
-5. Photos need no renaming — just add new dated album folders as usual and the Season filter picks up the year automatically.
+```bash
+python3 scripts/new_season.py 2027-28 --acha-season ID --dry-run
+```
+
+Run it again without `--dry-run`. `ID` is the ACHA's number for the new season; if it is not published yet, leave `--acha-season` off and add it to `season.json` later. Add `--keep-roster` to start from last season's rosters.
+
+It creates empty games, roster and stats files for both teams and leaves old seasons alone (they stay in each Season dropdown). Then:
+
+1. Add the games to `updates/d2/games-2027-28.csv` and `updates/d3/games-2027-28.csv`. Game pages take the opponent and Home/Away/Neutral from these files.
+2. Fill in both roster files.
+3. Replace `schedule.jpg` and `M2A/schedule.jpg`.
+4. For a new opponent, put its logo in `school-logos` (and `M2A/school-logos`) and add it to `opponentLogoMap` in `scores.js` and `game-report.js`. Without one, its initials show.
+5. Photos need no changes: the year comes from each album's folder name.
+
+Commit and push everything together.
 
 ## Quick Checklist
 
-- Photos are inside a dated game folder under `photos`.
-- Scores are updated in the current season's `games-YYYY-YY.csv`, not in static HTML.
+- Photos are inside a dated game folder under `updates/d2/photos`.
+- Scores are updated in the current season's `updates/d2/games-YYYY-YY.csv`, not in static HTML.
 - Report file names exactly match the corresponding game IDs.
 - Article files include valid front matter and a date.
 - Stats headers and column order are unchanged.

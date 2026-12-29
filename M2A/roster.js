@@ -1,45 +1,16 @@
-// Add a new entry at the top when a new season starts, and add a matching roster-YYYY-YY.csv file.
-const rosterSeasons = [
-  { id: '2026-27', label: '2026-27', file: 'roster-2026-27.csv' }
-];
-
-const fallbackRosterGroups = {
-  forwards: [
-    [4, 'Brody Nyitrai', 'Sophomore', '', '', '', 'Williamsville, NY'],
-    [7, 'Taizo Cesari', 'Freshman', '', '', '', 'Blacksburg, VA'],
-    [8, 'Colin Coakley', 'Junior', '', '', '', 'Cranford, NJ'],
-    [10, 'Mason Skarka', 'Sophomore', '', '', '', 'Leesburg, VA'],
-    [11, 'Austin Hryn', 'Junior', '', '', '', 'Cary, NC'],
-    [12, 'Joel Vizard', 'Sophomore', '', '', '', 'Arlington, VA'],
-    [13, 'Victor Doucet', 'Freshman', '', '', '', 'Wayne, PA'],
-    [14, 'Grayson Winkler', 'Junior', '', '', '', 'Olney, MD'],
-    [17, 'Lester Benitez', 'Sophomore', '', '', '', 'Silver Spring, MD'],
-    [18, 'Colm Mulhall', 'Sophomore', '', '', '', 'Milton, MA'],
-    [19, 'Jackson Benward', 'Junior', '', '', '', 'New Providence, NJ'],
-    [22, 'Ryan Degnan', 'Freshman', '', '', '', 'Falls Church, VA'],
-    [23, 'Christopher Kube', '5th', '', '', '', 'Cranford, NJ'],
-    [25, 'Joseph Piccolo', 'Freshman', '', '', '', 'Stafford, VA'],
-    [27, 'Tyler Ng', 'Freshman', '', '', '', 'Floral Park, NY'],
-    [28, 'Adam Turski', 'Sophomore', '', '', '', 'Blacksburg, VA']
-  ],
-  defensemen: [
-    [2, 'Caelan Rea', 'Junior', '', '', '', 'Waxhaw, NC'],
-    [3, 'Alexander Yellin', 'Freshman', '', '', '', 'McLean, VA'],
-    [5, 'Tyler Simo', 'Sophomore', '', '', '', 'West Greenwich, RI'],
-    [6, 'Sam Hosier', 'Freshman', '', '', '', 'Blacksburg, VA'],
-    [9, 'Nicholas Frantz', 'Senior', '', '', '', 'Manassas, VA'],
-    [16, 'Thijs Bakker', 'Junior', '', '', '', 'Arlington, VA'],
-    [20, 'Logan Pearle', 'Freshman', '', '', '', 'Stamford, CT'],
-    [21, 'Dean Hryn', 'Senior', '', '', '', 'Cary, NC'],
-    [24, 'Brandon Anderson', 'Junior', '', '', '', 'Middletown, NY'],
-    [26, 'Alex Mallios', 'Freshman', '', '', '', 'Manhasset, NY']
-  ],
-  goalies: [
-    [30, 'Dante Dilegge', 'Sophomore', '', '', '', 'Branford, CT'],
-    [31, 'Liam Conry', 'Sophomore', '', '', '', 'Brooklyn, NY'],
-    [32, 'Matt Kohlhepp', 'Freshman', '', '', '', 'Doylestown, PA']
-  ]
-};
+// Seasons are listed in season.json (newest first). See "Starting a new season" in the README.
+async function loadSeasonIds() {
+  try {
+    const response = await fetch('../season.json', { cache: 'no-store' });
+    const { seasons } = await response.json();
+    if (seasons.length) return seasons;
+  } catch (error) {
+    console.info('season.json is not available.');
+  }
+  return ['2026-27'];
+}
+let rosterSeasons = [];
+const rosterSeason = id => ({ id, label: id, file: `../updates/d3/roster-${id}.csv` });
 
 const rosterColumns = ['#', 'Name', 'Year', 'Height', 'Weight', 'Shot / Catch', 'Hometown'];
 const yearAbbreviations = { Freshman: 'FR', Sophomore: 'SO', Junior: 'JR', Senior: 'SR', '5th': '5TH' };
@@ -91,16 +62,15 @@ async function loadRoster(season) {
     const response = await fetch(season.file, { cache: 'no-store' });
     if (!response.ok) throw new Error(`Unable to load ${season.file}`);
     const rows = parseRosterCsv(await response.text()).slice(1).filter(row => row.length > 2 && row[2]);
-    if (!rows.length) throw new Error(`No rows in ${season.file}`);
-    const rosterGroups = {};
+        const rosterGroups = {};
     rows.forEach(([group, number, name, year, height, weight, shot, hometown]) => {
       if (!rosterGroups[group]) rosterGroups[group] = [];
       rosterGroups[group].push([number, name, year, height, weight, shot, hometown]);
     });
     renderRosterGroups(rosterGroups);
   } catch (error) {
-    renderRosterGroups(fallbackRosterGroups);
-    console.info(`${season.file} is not available; showing the local fallback roster.`);
+    renderRosterGroups({});
+    console.info(`${season.file} is not available.`);
   }
   updateSeasonText(season);
 }
@@ -115,5 +85,8 @@ function initSeasonSelect() {
   });
 }
 
-initSeasonSelect();
-loadRoster(rosterSeasons[0]);
+loadSeasonIds().then(ids => {
+  rosterSeasons = ids.map(rosterSeason);
+  initSeasonSelect();
+  loadRoster(rosterSeasons[0]);
+});

@@ -1,12 +1,17 @@
-// Add a new entry at the top when a new season starts, and add matching stats/skaters-YYYY-YY.csv and stats/goalies-YYYY-YY.csv files.
-const statsSeasons = [
-  { id: '2026-27', label: '2026-27', skaters: 'stats/skaters-2026-27.csv', goalies: 'stats/goalies-2026-27.csv' }
-];
+// Seasons are listed in season.json (newest first). See "Starting a new season" in the README.
+async function loadSeasonIds() {
+  try {
+    const response = await fetch('season.json', { cache: 'no-store' });
+    const { seasons } = await response.json();
+    if (seasons.length) return seasons;
+  } catch (error) {
+    console.info('season.json is not available.');
+  }
+  return ['2026-27'];
+}
+let statsSeasons = [];
+const statsSeason = id => ({ id, label: id, skaters: `updates/d2/skaters-${id}.csv`, goalies: `updates/d2/goalies-${id}.csv` });
 
-const fallbackSkaters = [
-  [2, 'Bryan Rice', 'D'], [3, 'Ethan Garlock', 'F'], [6, "Justin D'Antona", 'F'], [7, 'JH Lages', 'D'], [8, 'Cooper Reger', 'F'], [9, 'Sean Mohr', 'D'], [10, 'Zack Stewart', 'F'], [11, 'Michael McCabe', 'F'], [13, 'Murphy MacLeod', 'D'], [14, 'Barrett Lunder', 'F'], [15, 'Tyler Gordon', 'F'], [16, 'Jacob Wachtel', 'F'], [18, 'Casey Reagan', 'D'], [19, 'Hunter Day', 'D'], [20, 'Tyler Skarka', 'D'], [21, 'Gavin Nau', 'F'], [22, 'Max Sullivan', 'D'], [24, 'West Vaillant', 'F'], [25, 'Billy Linardakis', 'D'], [26, 'Chase Olszewski', 'F'], [27, 'Dhruv Thakare', 'D'], [40, 'Jackson DeVivo', 'F'], [41, 'Kam Khazai', 'F'], [42, 'Ewan Andrew', 'F']
-];
-const fallbackGoalies = [[30, 'Declan Heffernan', 'G'], [31, 'Wyatt Cleveland', 'G'], [32, 'Aidan Khazai', 'G'], [33, 'Tucker Forrest', 'G']];
 const tables = document.querySelectorAll('.stats-table');
 const loadedRows = new Map();
 
@@ -29,10 +34,6 @@ function parseCsv(csv) {
     fields.push(field.trim());
     return fields;
   });
-}
-
-function fallbackRows(players) {
-  return players.map(player => [...player, ...Array.from({ length: 12 }, () => '--')]);
 }
 
 function renderRows(table, rows) {
@@ -97,29 +98,30 @@ function addHeaderSorting(table, rows) {
     });
   });
   headers[0].setAttribute('aria-sort', 'ascending');
-  loadedRows.set(table, rows);
 }
 
-async function loadTable(table, path, fallback) {
+async function loadTable(table, path) {
+  let rows = [];
   try {
     const response = await fetch(path, { cache: 'no-store' });
     if (!response.ok) throw new Error(`Unable to load ${path}`);
-    const rows = parseCsv(await response.text()).slice(1).filter(row => row.length > 1 && row[1]);
-    if (!rows.length) throw new Error(`No rows in ${path}`);
-    loadedRows.set(table, rows);
-    withViewTransition(() => { renderRows(table, sortRows(rows, 'number:asc')); addHeaderSorting(table, rows); });
+    rows = parseCsv(await response.text()).slice(1).filter(row => row.length > 1 && row[1]);
   } catch (error) {
-    const rows = fallbackRows(fallback);
-    loadedRows.set(table, rows);
-    withViewTransition(() => { renderRows(table, sortRows(rows, 'number:asc')); addHeaderSorting(table, rows); });
-    console.info(`${path} is not available; showing the local fallback roster.`);
+    console.info(`${path} is not available.`);
   }
+  loadedRows.set(table, rows);
+  withViewTransition(() => {
+    renderRows(table, sortRows(rows, 'number:asc'));
+    if (!rows.length) table.querySelector('tbody').innerHTML = `<tr><td colspan="${table.querySelectorAll('thead th').length}">No stats yet this season.</td></tr>`;
+    table.querySelectorAll('thead th').forEach((cell, index) => { cell.removeAttribute('aria-sort'); cell.dataset.sortDirection = index ? '' : 'asc'; });
+    if (!table.dataset.sortingReady) { table.dataset.sortingReady = 'true'; addHeaderSorting(table, rows); }
+  });
 }
 
 function loadSeason(season) {
   document.querySelectorAll('[data-season-text]').forEach(el => { el.textContent = season.label; });
-  loadTable(tables[0], season.skaters, fallbackSkaters);
-  loadTable(tables[1], season.goalies, fallbackGoalies);
+  loadTable(tables[0], season.skaters);
+  loadTable(tables[1], season.goalies);
 }
 
 function initSeasonSelect() {
@@ -132,5 +134,8 @@ function initSeasonSelect() {
   });
 }
 
-initSeasonSelect();
-loadSeason(statsSeasons[0]);
+loadSeasonIds().then(ids => {
+  statsSeasons = ids.map(statsSeason);
+  initSeasonSelect();
+  loadSeason(statsSeasons[0]);
+});

@@ -5,7 +5,7 @@ from urllib.parse import quote
 
 
 ROOT = Path(__file__).resolve().parent
-NEWS_DIRECTORY = ROOT / 'news'
+NEWS_DIRECTORY = ROOT / 'updates' / 'news'
 OUTPUT_FILE = NEWS_DIRECTORY / 'news-index.json'
 
 

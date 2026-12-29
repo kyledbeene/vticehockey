@@ -1,12 +1,9 @@
 const repository = 'kyledbeene/vticehockey';
-const reportDirectory = 'game-reports';
+const reportDirectory = 'updates/d3/game-reports';
 const gameId = new URLSearchParams(window.location.search).get('game') || '';
 const gameParts = gameId.split('-');
 const gameDate = new Date(Number(gameParts[0]), Number(gameParts[1]) - 1, Number(gameParts[2]));
 const opponentKey = gameParts.slice(3).join('-');
-const opponentNames = {
-  'nc-state': 'NC State D1', unc: 'UNC D1', lindenwood: 'Lindenwood', siena: 'Siena', 'weber-state': 'Weber State', liberty: 'Liberty', 'liberty-d1': 'Liberty D1', 'wake-forest': 'Wake Forest', uncw: 'UNCW', hpu: 'HPU', 'fall-classic': 'ACCHL Fall Classic', 'south-carolina': 'South Carolina', wvu: 'WVU', ohio: 'Ohio', 'miami-oh': 'Miami (OH)', maryland: 'Maryland', 'acchl-playoffs': 'ACCHL Playoffs', 'acha-regionals': 'ACHA SE Regionals'
-};
 const opponentLogoMap = {
   'nc-state': 'school-logos/ncstate.png',
   unc: 'school-logos/unc.png',
@@ -27,11 +24,13 @@ const opponentLogoMap = {
   'acchl-playoffs': 'school-logos/acchl.png',
   'acha-regionals': 'school-logos/acha.png'
 };
-const awayGames = new Set(['2026-09-11-nc-state', '2026-09-12-unc', '2026-09-18-lindenwood', '2026-09-19-siena', '2026-09-20-weber-state', '2026-09-25-liberty', '2026-10-09-wake-forest', '2026-10-10-wake-forest', '2026-10-23-hpu', '2026-10-24-hpu', '2026-10-30-liberty-d1', '2026-11-13-liberty']);
-const neutralGames = new Set(['2026-11-06-fall-classic', '2026-11-07-fall-classic', '2026-11-08-fall-classic', '2026-11-20-south-carolina', '2027-02-12-acchl-playoffs', '2027-02-13-acchl-playoffs', '2027-02-14-acchl-playoffs', '2027-02-19-acha-regionals', '2027-02-20-acha-regionals']);
-const gameLocation = neutralGames.has(gameId) ? 'Neutral' : awayGames.has(gameId) ? 'Away' : 'Home';
+// A season starts in August, so a January 2027 game belongs to 2026-27.
+const firstYear = gameDate.getMonth() >= 7 ? gameDate.getFullYear() : gameDate.getFullYear() - 1;
+const gameSeason = `${firstYear}-${String((firstYear + 1) % 100).padStart(2, '0')}`;
+// Filled in from the games file; until then the name is read from the game id.
+let gameLocation = 'TBD';
+let opponent = opponentKey.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ') || 'Opponent';
 const readableDate = gameDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).toUpperCase();
-const opponent = opponentNames[opponentKey] || 'Opponent';
 
 function decodeContent(value) { return decodeURIComponent(escape(atob(value.replace(/\n/g, '')))); }
 function parseReport(markdown) {
@@ -50,7 +49,7 @@ function renderMarkdown(markdown) {
 function renderReport(report) {
   const opponentLogo = opponentKey === 'liberty' || opponentKey === 'liberty-d1'
     ? gameLocation === 'Home' ? 'school-logos/libertyhome.png' : 'school-logos/libertyaway.png'
-    : opponentLogoMap[opponentKey] || 'school-logos/libertyaway.png';
+    : opponentLogoMap[opponentKey] || '';
   const opponentLogoEl = document.querySelector('#report-opponent-logo');
   const opponentBadge = opponent.replace(/[^A-Za-z ]/g, '').split(/\s+/).map(word => word[0]).join('').slice(0, 4).toUpperCase() || 'OPP';
   document.title = `${opponent} | Virginia Tech Hockey Game Report`;
@@ -63,6 +62,7 @@ function renderReport(report) {
   document.querySelector('#report-location').textContent = gameLocation;
   document.querySelector('#report-opponent').textContent = opponent;
   if (opponentLogoEl) {
+    opponentLogoEl.style.display = opponentLogo ? '' : 'none';
     opponentLogoEl.src = opponentLogo;
     opponentLogoEl.alt = `${opponent} logo`;
     opponentLogoEl.onerror = function() {
@@ -77,16 +77,17 @@ function renderReport(report) {
   const fallbackMark = document.querySelector('#report-opponent-mark');
   if (fallbackMark) {
     fallbackMark.textContent = opponentBadge;
-    fallbackMark.style.display = 'none';
+    fallbackMark.style.display = opponentLogo ? 'none' : 'flex';
   }
 }
 async function loadScore() {
   try {
-    // Update this filename when a new season's games CSV is added.
-    const response = await fetch('games-2026-27.csv', { cache: 'no-store' });
+    const response = await fetch(`../updates/d3/games-${gameSeason}.csv`, { cache: 'no-store' });
     if (!response.ok) return;
     const row = responseTextToRows(await response.text()).find(item => item[0] === gameId);
     if (!row) return;
+    gameLocation = row[2] || gameLocation;
+    opponent = row[3] || opponent;
     const scores = [row[4], row[5]];
     document.querySelector('#report-vt-score').textContent = scores[0] || 'TBD';
     document.querySelector('#report-opponent-score').textContent = scores[1] || 'TBD';
@@ -105,5 +106,8 @@ async function loadReport() {
   }
 }
 renderReport({ title: `${opponent} game report`, summary: 'The complete recap, final score, and game-day notes will be added here.', date: readableDate, body: '' });
-loadScore();
-loadReport();
+// The games file first, so the report shows the right opponent and location.
+loadScore().then(() => {
+  renderReport({ title: `${opponent} game report`, summary: 'The complete recap, final score, and game-day notes will be added here.', date: readableDate, body: '' });
+  loadReport();
+});

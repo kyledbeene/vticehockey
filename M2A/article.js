@@ -20,7 +20,7 @@ function render(article) {
 async function loadArticle() {
   try {
     if (!filename) throw new Error('Missing article filename');
-    const response = await fetch(`https://raw.githubusercontent.com/kyledbeene/vticehockey/main/news/${encodeURIComponent(filename)}`);
+    const response = await fetch(`https://raw.githubusercontent.com/kyledbeene/vticehockey/main/updates/news/${encodeURIComponent(filename)}`);
     if (!response.ok) throw new Error('Article not found');
     render(parseArticle(await response.text(), filename.replace(/\.md$/i, '').replace(/[-_]/g, ' ')));
   } catch (error) {

@@ -1,4 +1,4 @@
-const articleIndexPath = location.pathname.includes('/M2A/') ? '../news/news-index.json' : 'news/news-index.json';
+const articleIndexPath = location.pathname.includes('/M2A/') ? '../updates/news/news-index.json' : 'updates/news/news-index.json';
 const articleCacheKey = 'vthockey-news-index-v1';
 const articleCacheDuration = 5 * 60 * 1000;
 const fallbackArticles = [

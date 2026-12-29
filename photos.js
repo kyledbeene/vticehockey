@@ -1,9 +1,9 @@
 const repository = 'kyledbeene/vticehockey';
-const directory = 'photos';
+const directory = 'updates/d2/photos';
 const grid = document.querySelector('.photo-grid');
 function titleFromFolder(folder) { return folder.replace(/^\d{4}-\d{2}-\d{2}-?/, '').replace(/[-_]/g, ' ').replace(/\b\w/g, letter => letter.toUpperCase()); }
 function dateFromFolder(folder) { const match = folder.match(/^(\d{4})-(\d{2})-(\d{2})/); return match ? new Date(`${match[1]}-${match[2]}-${match[3]}T12:00:00`).toLocaleDateString('en-US', {month:'short', day:'numeric', year:'numeric'}).toUpperCase() : 'GAME PHOTOS'; }
-function renderAlbums(albums) { grid.innerHTML = albums.map(album => `<a class="photo-folder" href="photo-album-index.html?album=${encodeURIComponent(album.name)}"><span class="folder-icon">▰</span><small>${dateFromFolder(album.name)}</small><h2>${titleFromFolder(album.name)}</h2><span class="folder-path">/photos/${album.name}</span></a>`).join(''); }
+function renderAlbums(albums) { grid.innerHTML = albums.map(album => `<a class="photo-folder" href="photo-album-index.html?album=${encodeURIComponent(album.name)}"><span class="folder-icon">▰</span><small>${dateFromFolder(album.name)}</small><h2>${titleFromFolder(album.name)}</h2><span class="folder-path">/updates/d2/photos/${album.name}</span></a>`).join(''); }
 
 // Groups by hockey season (e.g. Jan 2026 belongs to the 2025-26 season, not calendar year 2026).
 function seasonFromDate(year, month) {

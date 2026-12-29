@@ -1,5 +1,5 @@
 const repository = 'kyledbeene/vticehockey';
-const directory = 'game-notes';
+const directory = 'updates/d3/game-notes';
 const filename = new URLSearchParams(window.location.search).get('note');
 const title = filename ? filename.replace(/\.pdf$/i, '').replace(/^\d{4}-\d{2}-\d{2}-?/, '').replace(/[-_]/g, ' ').replace(/\b\w/g, letter => letter.toUpperCase()) : 'Game Notes';
 const dateMatch = filename && filename.match(/^(\d{4})-(\d{2})-(\d{2})/);

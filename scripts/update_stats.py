@@ -15,15 +15,16 @@ import csv, json, re, sys, time, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SEASON_FILE = "2026-27"
+CONFIG = json.loads((ROOT / "season.json").read_text())   # written by scripts/new_season.py
+SEASON_FILE = CONFIG["seasons"][0]
 DOWNLOADS = Path.home() / "Downloads"
 MAX_AGE_HOURS = 72
 
 # ---- D2 (ACHA / HockeyTech) --------------------------------------------------
 ACHA_BASE = "https://lscluster.hockeytech.com/feed/index.php?key=e6867b36742a0c9d&client_code=acha&fmt=json"
-ACHA_SEASON, ACHA_TEAM = 73, 372            # 2026-27 men's season, Virginia Tech
-D2_DIR = ROOT / "stats"
-D3_DIR = ROOT / "M2A" / "stats"
+ACHA_SEASON, ACHA_TEAM = CONFIG["acha"]["season"], CONFIG["acha"]["team"]
+D2_DIR = ROOT / "updates" / "d2"
+D3_DIR = ROOT / "updates" / "d3"
 
 def fetch(q):
     with urllib.request.urlopen(urllib.request.Request(ACHA_BASE + q, headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as r:
@@ -128,6 +129,8 @@ def write(path, header, body, dry):
 
 def run_d2(dry):
     print("D2 (ACHA feed)")
+    if not ACHA_SEASON:
+        sys.exit(f"  Add the ACHA season id for {SEASON_FILE} to season.json first.")
     sk = [dict(num=p["jersey_number"], name=p["name"], pos=p["position"], stats=acha_skater(p))
           for p in fetch(f"&feed=modulekit&view=statviewtype&season_id={ACHA_SEASON}&team_id={ACHA_TEAM}")]
     gk = [dict(num=p.get("jersey_number", ""), name=p["name"], pos="G", stats=acha_goalie(p))
@@ -171,4 +174,4 @@ if __name__ == "__main__":
     if mode in ("d2", "all"): run_d2(dry)
     if mode in ("d3", "all"): run_d3(dry)
     if mode not in ("d2", "d3", "all"): sys.exit(__doc__)
-    print("Done. Review with `git diff stats M2A/stats`, then commit." if not dry else "Dry run, nothing written.")
+    print("Done. Review with `git diff updates`, then commit." if not dry else "Dry run, nothing written.")
