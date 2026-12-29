@@ -59,20 +59,22 @@ Edit `games-2026-27.csv`. Do not edit the score cards in `scores.html`; those ca
 Keep this header unchanged:
 
 ```csv
-id,date,location,opponent,vt_score,opp_score
+id,date,location,opponent,vt_score,opp_score,note,time,highlights
 ```
 
 Find the game row and replace `TBD` with the final scores:
 
 ```csv
-2026-09-11-nc-state,2026-09-11,Away,NC State D1,4,2
+2026-09-11-nc-state,2026-09-11,Away,NC State D1,4,2,,19:30,
 ```
 
 The columns are:
 
 ```text
-id, date, location, opponent, Virginia Tech score, opponent score
+id, date, location, opponent, Virginia Tech score, opponent score, note, puck drop time, highlights link
 ```
+
+`note`, `time` and `highlights` may be left empty, but keep their commas. D3 has its own file, `M2A/games-2026-27.csv`.
 
 Use `TBD` for a game that has not been played. Keep the existing `id`, date, location, and opponent unless the schedule itself needs to change. The Scores page, homepage result card, and Game Report matchup all use this file.
 
@@ -113,6 +115,64 @@ Add scoring details here.
 ```
 
 The report page gets the matchup and score from `games-2026-27.csv`, and gets the title, summary, date, and recap from the Markdown file. Update the score in `games-2026-27.csv` separately; do not put the score in the report file as a replacement for the CSV score.
+
+## The VT Hockey app
+
+The app reads this website's files, so posting here updates the app too. These are the extra steps for it.
+
+### Before a game
+
+- Put the puck drop time in the `time` column, in 24-hour Eastern time (`19:30` is 7:30 PM). Game reminders are sent an hour before it, or at 10 AM if it is empty.
+
+### On game day
+
+Once the score server is set up:
+
+1. Open OBS and the scoreboard page.
+2. On the broadcast computer, in the app's `server` folder, run `npm run obs` (add `-- d2` or `-- d3` if both teams play).
+3. Keep score as usual. It is only read while OBS is streaming, and it waits for 0-0 first. Alerts go out after 3 minutes without a change.
+4. Set the period to **FINAL** and leave the helper running until it says it sent the final.
+
+### After a game
+
+1. Enter the final score in the games file. The app's live score does not fill it in.
+2. When the highlights are on YouTube, paste the link in the `highlights` column. Until then the app says "Highlights coming soon."
+3. For a box score and recap, add a game report (see Game Reports above). A table like this becomes the box score:
+
+```markdown
+## Box score
+
+| Team | 1st | 2nd | 3rd | Final |
+|---|---|---|---|---|
+| VT | 3 | 4 | 3 | 10 |
+| WVU | 0 | 1 | 1 | 2 |
+```
+
+The app looks for D3 reports in `M2A/game-reports`. The website's D3 report page still reads `game-reports`, where D2 and D3 games on the same date against the same team would share a file.
+
+### Sponsors
+
+To show a sponsor in the app, add `sponsors.csv` to the main folder. Images are paths in this repository or full web addresses, and links must start with `http`.
+
+```csv
+name,image,link
+Example Pizza,sponsors/example.png,https://example.com
+```
+
+### New season
+
+The app's file names are set in the app itself (`src/data.ts` and `server/obs-bridge.mjs`), so they need updating there too, followed by a new app release.
+
+### One-time setup still to do
+
+- [ ] Create a Cloudflare account and deploy the score server.
+- [ ] Fill in `server/.env.bridge` on the broadcast computer.
+- [ ] Create an Expo account and an Apple Developer membership for the iPhone app and its alerts.
+- [ ] Set up Google Firebase and Google Play for Android.
+- [ ] Try the OBS helper with `npm run obs -- --dry-run` on a game day.
+- [ ] Create a Google AdMob account if you still want automatic ads.
+
+The full setup steps are in `server/README.md` in the app's project folder.
 
 ## Articles
 

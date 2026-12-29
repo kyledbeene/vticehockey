@@ -69,3 +69,7 @@ Older seasons remain selectable from each dropdown as long as their CSV files st
 ## Auto-updating stats
 
 Run `python3 scripts/update_stats.py d2` after a D2 game to pull the latest numbers from the ACHA stats feed into `stats/*.csv`. For D3, export the player and goalie tables from GameSheet (they save to Downloads as `player-stats*.csv` and `goalie-stats*.csv`), then run `python3 scripts/update_stats.py d3` to merge them into `M2A/stats/*.csv`. Use `all` for both and `--dry-run` to preview. Existing names, positions and row order are kept; only the stat columns change. Then review with `git diff` and commit.
+
+## VT Hockey app
+
+The app reads this site's files. For the extra steps it needs (game times, highlights, box scores, sponsors and game day), see "The VT Hockey app" in `UPLOAD-GUIDE.md`.
