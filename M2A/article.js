@@ -4,7 +4,7 @@ function parseArticle(markdown, fallbackTitle = 'Virginia Tech Hockey') {
   const fields = {};
   if (match) match[1].split('\n').forEach(line => { const separator = line.indexOf(':'); if (separator > -1) fields[line.slice(0, separator).trim()] = line.slice(separator + 1).trim().replace(/^['"]|['"]$/g, ''); });
   const title = fields.title || (markdown.match(/^#\s+([^\n]+)/m) || [null, fallbackTitle])[1];
-  const body = markdown.replace(/^---[\s\S]*?---/, '').replace(/^#\s+[^\n]+\s*/, '').replace(/^!\[[^\]]*\]\([^)]*\)\s*/m, '').trim();
+  const body = markdown.replace(/^---[\s\S]*?---/, '').trim().replace(/^#\s+[^\n]+\s*/, '').replace(/^!\[[^\]]*\]\([^)]*\)\s*/m, '').trim();
   return {title, category: fields.category || 'NEWS', author: fields.author || '', date: fields.date || '', image: fields.image || '', body};
 }
 function render(article) {
@@ -14,7 +14,7 @@ function render(article) {
   author.hidden = !article.author;
   author.textContent = article.author ? `By ${article.author}` : '';
   document.querySelector('#article-title').textContent = article.title;
-  document.querySelector('#article-body').innerHTML = article.body.split(/\n\s*\n/).filter(Boolean).map(block => block.startsWith('## ') ? `<h3>${block.slice(3)}</h3>` : `<p>${block.replace(/^[-*] /gm, '• ')}</p>`).join('');
+  document.querySelector('#article-body').innerHTML = article.body.replace(/^(#{1,6}[ \t].*)$/gm, '\n$1\n').split(/\n\s*\n/).map(block => block.trim()).filter(Boolean).map(block => /^#{1,6}[ \t]/.test(block) ? `<h3>${block.replace(/^#+[ \t]+/, '')}</h3>` : `<p>${block.replace(/^[-*] /gm, '• ')}</p>`).join('');
   if (article.image) { const image = document.querySelector('#article-image'); image.src = article.image; image.alt = article.title; image.hidden = false; }
 }
 async function loadArticle() {
