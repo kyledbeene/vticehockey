@@ -183,13 +183,9 @@ Before the game:
 
 1. Check the game is in the games file with the right date and time.
 2. Open OBS and the scoreboard page, and set the scoreboard to 0-0.
-3. On the broadcast computer, open Terminal and run:
+3. On the broadcast computer, open the `vt-hockey-app` folder on the Desktop and double-click **Start Game Day.command**. A Terminal window opens.
 
-```bash
-cd ~/Desktop/vt-hockey-app/server && npm run obs
-```
-
-If both teams play that day, add `-- d2` or `-- d3` to the end, and restart it with the other one for the second game.
+If both teams play that day, it asks which one: type `d2` or `d3` and press Return. Double-click it again for the second game.
 
 During the game:
 
@@ -197,7 +193,9 @@ During the game:
 - A score alert goes out after the score has not changed for 3 minutes. The score in the app updates sooner, so fix mistakes quickly.
 - The app also shows the clock, shots and power plays.
 
-After the game, set the period to **FINAL** and leave Terminal open until it says it sent the final. Then press Control+C.
+After the game, set the period to **FINAL** and leave the window open until it says **Website updated**. Then press any key to close it.
+
+If it says **WEBSITE NOT UPDATED**, it gives the reason. Fix that and double-click the starter again.
 
 **If OBS is not working:** in the app, tap the gear, then **Scorekeeper sign in**, pick the game and tap **Start game**. Tap each goal, then **Final**.
 
@@ -209,7 +207,7 @@ cd ~/Desktop/vt-hockey-app/server && GAME_DATE=2027-01-15 npm run obs -- d2 --dr
 
 ### After a game
 
-1. **Final score:** replace both `TBD`s in the games file. The live score does not fill this in.
+1. **Final score:** the game day starter fills this in on its own. If you did not use it, or scored by hand in the app, replace both `TBD`s in the games file.
 2. **Highlights:** paste the YouTube link at the very end of the game's line. It must start with `https://` and be a youtube.com or youtu.be link. Until then the app says "Highlights coming soon."
 
 ```csv
