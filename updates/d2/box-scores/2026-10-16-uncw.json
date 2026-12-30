@@ -1,0 +1,603 @@
+{
+ "id": "2026-10-16-uncw",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "Lancerlot Sports Complex",
+ "attendance": 0,
+ "vtHome": true,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   1,
+   2,
+   1
+  ],
+  "opp": [
+   1,
+   1,
+   1
+  ]
+ },
+ "shots": {
+  "vt": [
+   21,
+   14,
+   22
+  ],
+  "opp": [
+   14,
+   11,
+   12
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   1,
+   4
+  ],
+  "opp": [
+   1,
+   3
+  ]
+ },
+ "pim": {
+  "vt": 6,
+  "opp": 8
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "5:12",
+   "team": "opp",
+   "num": "76",
+   "name": "Yianni Tsatsoulis",
+   "assists": [
+    {
+     "num": "4",
+     "name": "Cooper Thomas"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "10:10",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "assists": [
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "0:28",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "assists": [
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    },
+    {
+     "num": "3",
+     "name": "Ethan Garlock"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "1:37",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "assists": [
+    {
+     "num": "2",
+     "name": "Bryan Rice"
+    },
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "2",
+   "time": "18:20",
+   "team": "opp",
+   "num": "17",
+   "name": "Colin Roberts",
+   "assists": [
+    {
+     "num": "11",
+     "name": "Zachary Onze"
+    },
+    {
+     "num": "7",
+     "name": "Christopher Cuddy"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "5:07",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "assists": [
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    },
+    {
+     "num": "3",
+     "name": "Ethan Garlock"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "18:15",
+   "team": "opp",
+   "num": "88",
+   "name": "William Reichelt",
+   "assists": [
+    {
+     "num": "17",
+     "name": "Colin Roberts"
+    },
+    {
+     "num": "11",
+     "name": "Zachary Onze"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "13:15",
+   "team": "opp",
+   "num": "75",
+   "name": "Lucas Moses",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "1",
+   "time": "16:36",
+   "team": "vt",
+   "num": "8",
+   "name": "Cooper Reger",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "2",
+   "time": "02:30",
+   "team": "opp",
+   "num": "8",
+   "name": "Biagio Pepe",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "2",
+   "time": "13:50",
+   "team": "opp",
+   "num": "7",
+   "name": "Christopher Cuddy",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "2",
+   "time": "20:00",
+   "team": "vt",
+   "num": "2",
+   "name": "Bryan Rice",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "3",
+   "time": "09:11",
+   "team": "vt",
+   "num": "22",
+   "name": "Max Sullivan",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "3",
+   "time": "11:34",
+   "team": "opp",
+   "num": "4",
+   "name": "Cooper Thomas",
+   "minutes": 2,
+   "call": "Holding The Stick"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "33",
+    "name": "Tucker Forrest",
+    "toi": "60:00",
+    "sa": 37,
+    "ga": 3,
+    "sv": 34,
+    "result": "W"
+   }
+  ],
+  "opp": [
+   {
+    "num": "29",
+    "name": "Mitch Wiemer",
+    "toi": "60:00",
+    "sa": 57,
+    "ga": 4,
+    "sv": 53,
+    "result": "L"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Cooper Reger",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 0,
+    "a": 3,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Murphy Macleod",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Jacob Wachtel",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Casey Reagan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Hunter Day",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Max Sullivan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "24",
+    "name": "Albany Vaillant",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "William Linardakis",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "29",
+    "name": "Marshall Campbell",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "40",
+    "name": "Jackson Devivo",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 3,
+    "a": 1,
+    "pts": 4,
+    "pim": 0
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "3",
+    "name": "Benjamin Kane",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "4",
+    "name": "Cooper Thomas",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "6",
+    "name": "Jakob Kolega",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Christopher Cuddy",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "8",
+    "name": "Biagio Pepe",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "11",
+    "name": "Zachary Onze",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Andrew Collins",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "17",
+    "name": "Colin Roberts",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Caden Smith",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "20",
+    "name": "Logan Neal",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Luke Crooker",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "23",
+    "name": "Andrew Raudabaugh",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "28",
+    "name": "Cory Levy",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "71",
+    "name": "Bowman Graves",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "75",
+    "name": "Lucas Moses",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "76",
+    "name": "Yianni Tsatsoulis",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "88",
+    "name": "William Reichelt",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "96",
+    "name": "Nick Dandrea",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ]
+ }
+}

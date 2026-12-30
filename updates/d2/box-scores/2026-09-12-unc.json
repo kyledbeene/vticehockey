@@ -1,0 +1,646 @@
+{
+ "id": "2026-09-12-unc",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "Orange County Sports Complex (NC)",
+ "attendance": 0,
+ "vtHome": false,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   3,
+   1,
+   2
+  ],
+  "opp": [
+   1,
+   1,
+   2
+  ]
+ },
+ "shots": {
+  "vt": [
+   15,
+   9,
+   6
+  ],
+  "opp": [
+   14,
+   8,
+   4
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   1,
+   0
+  ],
+  "opp": [
+   1,
+   0
+  ]
+ },
+ "pim": {
+  "vt": 6,
+  "opp": 8
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "2:17",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "assists": [
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    },
+    {
+     "num": "18",
+     "name": "Casey Reagan"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "3:24",
+   "team": "opp",
+   "num": "72",
+   "name": "Owen Kenny",
+   "assists": [
+    {
+     "num": "23",
+     "name": "Issa Mansour"
+    },
+    {
+     "num": "10",
+     "name": "Harveer Kamboj"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "6:02",
+   "team": "vt",
+   "num": "7",
+   "name": "Jackson Lages",
+   "assists": [
+    {
+     "num": "19",
+     "name": "Marshall Campbell"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "14:56",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "assists": [],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "3:38",
+   "team": "opp",
+   "num": "44",
+   "name": "Will Smith",
+   "assists": [
+    {
+     "num": "29",
+     "name": "Jonah Bortone"
+    },
+    {
+     "num": "20",
+     "name": "Kevin Ma"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "2",
+   "time": "5:25",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "assists": [
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "0:04",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "assists": [],
+   "tags": [
+    "EN"
+   ]
+  },
+  {
+   "period": "3",
+   "time": "4:25",
+   "team": "opp",
+   "num": "26",
+   "name": "Ethan Balamucki",
+   "assists": [
+    {
+     "num": "29",
+     "name": "Jonah Bortone"
+    },
+    {
+     "num": "11",
+     "name": "Daniel Kauber"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "5:17",
+   "team": "opp",
+   "num": "16",
+   "name": "Jake Gelman",
+   "assists": [
+    {
+     "num": "10",
+     "name": "Harveer Kamboj"
+    },
+    {
+     "num": "9",
+     "name": "Nic Gingras"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "18:55",
+   "team": "vt",
+   "num": "2",
+   "name": "Bryan Rice",
+   "assists": [
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  }
+ ],
+ "penalties": [
+  {
+   "period": "2",
+   "time": "00:20",
+   "team": "opp",
+   "num": "18",
+   "name": "Drew Smith",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "02:40",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "minutes": 2,
+   "call": "Boarding"
+  },
+  {
+   "period": "2",
+   "time": "03:50",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "07:35",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "2",
+   "time": "13:07",
+   "team": "opp",
+   "num": "10",
+   "name": "Harveer Kamboj",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "08:23",
+   "team": "opp",
+   "num": "44",
+   "name": "Will Smith",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "3",
+   "time": "19:03",
+   "team": "opp",
+   "num": "26",
+   "name": "Ethan Balamucki",
+   "minutes": 2,
+   "call": "Hooking"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "31",
+    "name": "Wyatt Cleveland",
+    "toi": "60:00",
+    "sa": 26,
+    "ga": 4,
+    "sv": 22,
+    "result": "W"
+   }
+  ],
+  "opp": [
+   {
+    "num": "31",
+    "name": "Joseph Ambrosio",
+    "toi": "60:00",
+    "sa": 29,
+    "ga": 5,
+    "sv": 24,
+    "result": "L"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 3,
+    "a": 0,
+    "pts": 3,
+    "pim": 4
+   },
+   {
+    "num": "7",
+    "name": "Jackson Lages",
+    "pos": "D",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Cooper Reger",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Murphy Macleod",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Tyler Gordon",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Jacob Wachtel",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Casey Reagan",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Marshall Campbell",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "20",
+    "name": "Tyler Skarka",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Max Sullivan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "40",
+    "name": "Jackson Devivo",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "4",
+    "name": "Reid Finster",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "5",
+    "name": "Jack Sangster",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "9",
+    "name": "Nic Gingras",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Harveer Kamboj",
+    "pos": "D",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "11",
+    "name": "Daniel Kauber",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Cam Glonek",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Jake Gelman",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Drew Smith",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "20",
+    "name": "Kevin Ma",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "23",
+    "name": "Issa Mansour",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Nick Ansbacher",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Ethan Balamucki",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "27",
+    "name": "Robert Gull",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "29",
+    "name": "Jonah Bortone",
+    "pos": "D",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "44",
+    "name": "Will Smith",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "61",
+    "name": "Kash Bishop",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "72",
+    "name": "Owen Kenny",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "88",
+    "name": "Alex Kontos",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "91",
+    "name": "Daniel Hu",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ]
+ }
+}

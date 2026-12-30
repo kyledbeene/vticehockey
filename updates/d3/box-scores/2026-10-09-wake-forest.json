@@ -1,0 +1,736 @@
+{
+ "id": "2026-10-09-wake-forest",
+ "source": "GameSheet",
+ "status": "Final OT",
+ "venue": "Winston Salem Fairgrounds Annex",
+ "attendance": 0,
+ "vtHome": false,
+ "clock": "remaining",
+ "periods": [
+  "1",
+  "2",
+  "3",
+  "OT"
+ ],
+ "score": {
+  "vt": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "opp": [
+   1,
+   3,
+   2,
+   1
+  ]
+ },
+ "shots": {
+  "vt": [
+   18,
+   23,
+   10,
+   0
+  ],
+  "opp": [
+   11,
+   12,
+   12,
+   0
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   1,
+   5
+  ],
+  "opp": [
+   0,
+   3
+  ]
+ },
+ "pim": {
+  "vt": 10,
+  "opp": 12
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "19:39",
+   "team": "vt",
+   "num": "4",
+   "name": "Brody Nyitrai",
+   "assists": [
+    {
+     "num": "11",
+     "name": "Austin Hryn"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "09:50",
+   "team": "vt",
+   "num": "18",
+   "name": "Colm Mulhall",
+   "assists": [
+    {
+     "num": "23",
+     "name": "Christopher Kube"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "1",
+   "time": "07:40",
+   "team": "opp",
+   "num": "10",
+   "name": "Matthew Studdert",
+   "assists": [
+    {
+     "num": "19",
+     "name": "Miles Angley"
+    }
+   ],
+   "tags": [
+    "EN"
+   ]
+  },
+  {
+   "period": "2",
+   "time": "07:57",
+   "team": "vt",
+   "num": "4",
+   "name": "Brody Nyitrai",
+   "assists": [],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "04:55",
+   "team": "opp",
+   "num": "5",
+   "name": "Griffen Faherty",
+   "assists": [],
+   "tags": [
+    "EN"
+   ]
+  },
+  {
+   "period": "2",
+   "time": "03:55",
+   "team": "opp",
+   "num": "15",
+   "name": "Robert Mahoney",
+   "assists": [],
+   "tags": [
+    "EN"
+   ]
+  },
+  {
+   "period": "2",
+   "time": "00:23",
+   "team": "opp",
+   "num": "10",
+   "name": "Matthew Studdert",
+   "assists": [
+    {
+     "num": "5",
+     "name": "Griffen Faherty"
+    }
+   ],
+   "tags": [
+    "EN"
+   ]
+  },
+  {
+   "period": "3",
+   "time": "13:34",
+   "team": "opp",
+   "num": "23",
+   "name": "David Peracchia",
+   "assists": [
+    {
+     "num": "28",
+     "name": "Tuckerman Camera"
+    }
+   ],
+   "tags": [
+    "EN"
+   ]
+  },
+  {
+   "period": "3",
+   "time": "12:01",
+   "team": "vt",
+   "num": "11",
+   "name": "Austin Hryn",
+   "assists": [
+    {
+     "num": "27",
+     "name": "Tyler Ng"
+    },
+    {
+     "num": "24",
+     "name": "Brandon Anderson"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "10:29",
+   "team": "vt",
+   "num": "17",
+   "name": "Lester Benitez",
+   "assists": [
+    {
+     "num": "2",
+     "name": "Caelan Rea"
+    },
+    {
+     "num": "24",
+     "name": "Brandon Anderson"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "03:47",
+   "team": "opp",
+   "num": "23",
+   "name": "David Peracchia",
+   "assists": [
+    {
+     "num": "28",
+     "name": "Tuckerman Camera"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "00:51",
+   "team": "vt",
+   "num": "4",
+   "name": "Brody Nyitrai",
+   "assists": [
+    {
+     "num": "11",
+     "name": "Austin Hryn"
+    },
+    {
+     "num": "23",
+     "name": "Christopher Kube"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "OT",
+   "time": "03:29",
+   "team": "opp",
+   "num": "19",
+   "name": "Miles Angley",
+   "assists": [
+    {
+     "num": "23",
+     "name": "David Peracchia"
+    },
+    {
+     "num": "21",
+     "name": "Grady Stanley"
+    }
+   ],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "15:56",
+   "team": "vt",
+   "num": "20",
+   "name": "Logan Pearle",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "1",
+   "time": "10:10",
+   "team": "opp",
+   "num": "17",
+   "name": "Cole Carboneau",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "1",
+   "time": "06:27",
+   "team": "opp",
+   "num": "17",
+   "name": "Cole Carboneau",
+   "minutes": 2,
+   "call": "Elbowing"
+  },
+  {
+   "period": "2",
+   "time": "18:12",
+   "team": "opp",
+   "num": "27",
+   "name": "Jackson Winthrop",
+   "minutes": 2,
+   "call": "Holding"
+  },
+  {
+   "period": "2",
+   "time": "13:59",
+   "team": "vt",
+   "num": "23",
+   "name": "Christopher Kube",
+   "minutes": 2,
+   "call": "Too Many Players On The Ice"
+  },
+  {
+   "period": "2",
+   "time": "11:48",
+   "team": "opp",
+   "num": "21",
+   "name": "Grady Stanley",
+   "minutes": 2,
+   "call": "Holding"
+  },
+  {
+   "period": "3",
+   "time": "09:52",
+   "team": "vt",
+   "num": "28",
+   "name": "Adam Turski",
+   "minutes": 2,
+   "call": "Boarding"
+  },
+  {
+   "period": "3",
+   "time": "09:21",
+   "team": "opp",
+   "num": "28",
+   "name": "Tuckerman Camera",
+   "minutes": 2,
+   "call": "Boarding"
+  },
+  {
+   "period": "3",
+   "time": "08:16",
+   "team": "opp",
+   "num": "23",
+   "name": "David Peracchia",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "08:16",
+   "team": "vt",
+   "num": "24",
+   "name": "Brandon Anderson",
+   "minutes": 2,
+   "call": "Boarding"
+  },
+  {
+   "period": "3",
+   "time": "00:00",
+   "team": "vt",
+   "num": "3",
+   "name": "Alexander Yellin",
+   "minutes": 2,
+   "call": "Boarding"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "31",
+    "name": "Liam Conry",
+    "toi": "7:57",
+    "sa": 12,
+    "ga": 2,
+    "sv": 10,
+    "result": "L"
+   }
+  ],
+  "opp": [
+   {
+    "num": "1",
+    "name": "Benjamin Macgibbon",
+    "toi": "61:31",
+    "sa": 51,
+    "ga": 6,
+    "sv": 45,
+    "result": "W"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Caelan Rea",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "Alexander Yellin",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "4",
+    "name": "Brody Nyitrai",
+    "pos": "F",
+    "g": 3,
+    "a": 0,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Sam Hosier",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Colin Coakley",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "9",
+    "name": "Nicholas Frantz",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Austin Hryn",
+    "pos": "F",
+    "g": 1,
+    "a": 2,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Joel Vizard",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Victor Doucet",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Grayson Winkler",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Thijs Bakker",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "17",
+    "name": "Lester Benitez",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Colm Mulhall",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Jackson Benward",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "20",
+    "name": "Logan Pearle",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "22",
+    "name": "Ryan Degnan",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "23",
+    "name": "Christopher Kube",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "24",
+    "name": "Brandon Anderson",
+    "pos": "D",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "25",
+    "name": "Joseph Piccolo",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Alexander Mallios",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Tyler Ng",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "28",
+    "name": "Adam Turski",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   }
+  ],
+  "opp": [
+   {
+    "num": "5",
+    "name": "Griffen Faherty",
+    "pos": "",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Carter Lacorte",
+    "pos": "",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "9",
+    "name": "John Huth",
+    "pos": "RW",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Matthew Studdert",
+    "pos": "C",
+    "g": 2,
+    "a": 0,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Evan Arena",
+    "pos": "",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Mason Iandiario",
+    "pos": "LW",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Robert Mahoney",
+    "pos": "",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Carson Daggs",
+    "pos": "",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "17",
+    "name": "Cole Carboneau",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 4
+   },
+   {
+    "num": "19",
+    "name": "Miles Angley",
+    "pos": "",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "20",
+    "name": "Luke Jamies",
+    "pos": "",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Grady Stanley",
+    "pos": "",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "23",
+    "name": "David Peracchia",
+    "pos": "",
+    "g": 2,
+    "a": 1,
+    "pts": 3,
+    "pim": 2
+   },
+   {
+    "num": "26",
+    "name": "Tucker Dagget",
+    "pos": "",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Jackson Winthrop",
+    "pos": "",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "28",
+    "name": "Tuckerman Camera",
+    "pos": "D",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "31",
+    "name": "Hudson Feller",
+    "pos": "",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ]
+ }
+}

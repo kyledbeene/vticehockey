@@ -1,0 +1,553 @@
+{
+ "id": "2026-12-04-wvu",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "Lancerlot Sports Complex",
+ "attendance": 0,
+ "vtHome": true,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   1,
+   1,
+   1
+  ],
+  "opp": [
+   0,
+   2,
+   0
+  ]
+ },
+ "shots": {
+  "vt": [
+   16,
+   13,
+   17
+  ],
+  "opp": [
+   10,
+   13,
+   13
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   0,
+   3
+  ],
+  "opp": [
+   0,
+   3
+  ]
+ },
+ "pim": {
+  "vt": 6,
+  "opp": 6
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "4:55",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "assists": [
+    {
+     "num": "3",
+     "name": "Ethan Garlock"
+    },
+    {
+     "num": "4",
+     "name": "Jack Nolan"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "7:09",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "assists": [
+    {
+     "num": "17",
+     "name": "Johann Verheem"
+    },
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "7:43",
+   "team": "opp",
+   "num": "37",
+   "name": "Adam Scott",
+   "assists": [
+    {
+     "num": "78",
+     "name": "Ryan Crouse"
+    },
+    {
+     "num": "86",
+     "name": "Sean Sullivan"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "15:03",
+   "team": "opp",
+   "num": "85",
+   "name": "Landon Szazynski",
+   "assists": [],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "1:23",
+   "team": "vt",
+   "num": "24",
+   "name": "Albany Vaillant",
+   "assists": [
+    {
+     "num": "22",
+     "name": "Max Sullivan"
+    },
+    {
+     "num": "27",
+     "name": "Dhruv Thakare"
+    }
+   ],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "18:14",
+   "team": "opp",
+   "num": "86",
+   "name": "Sean Sullivan",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "2",
+   "time": "18:14",
+   "team": "vt",
+   "num": "7",
+   "name": "Jackson Lages",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "3",
+   "time": "05:51",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "minutes": 2,
+   "call": "Holding"
+  },
+  {
+   "period": "3",
+   "time": "07:00",
+   "team": "opp",
+   "num": "53",
+   "name": "Brady St. Onge",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "13:29",
+   "team": "vt",
+   "num": "22",
+   "name": "Max Sullivan",
+   "minutes": 2,
+   "call": "High Sticking"
+  },
+  {
+   "period": "3",
+   "time": "13:44",
+   "team": "opp",
+   "num": "53",
+   "name": "Brady St. Onge",
+   "minutes": 2,
+   "call": "Indirect Contact to the Head"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "33",
+    "name": "Tucker Forrest",
+    "toi": "60:00",
+    "sa": 36,
+    "ga": 2,
+    "sv": 34,
+    "result": "W"
+   }
+  ],
+  "opp": [
+   {
+    "num": "30",
+    "name": "Jackson Bernier",
+    "toi": "60:00",
+    "sa": 46,
+    "ga": 3,
+    "sv": 43,
+    "result": "L"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "4",
+    "name": "Jack Nolan",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Justin Dantona",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Jackson Lages",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Tyler Gordon",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "17",
+    "name": "Johann Verheem",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Casey Reagan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Max Sullivan",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "24",
+    "name": "Albany Vaillant",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "William Linardakis",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "29",
+    "name": "Marshall Campbell",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "5",
+    "name": "Samuel Jansky",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Ethan Richardson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Maxwell Sokol",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Luke Starr",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Charlie Wogisch",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Benjamin Zierski",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "29",
+    "name": "Chris Ferrero",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "34",
+    "name": "Riley Weekley",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "35",
+    "name": "Cooper Abraham",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "37",
+    "name": "Adam Scott",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "44",
+    "name": "Carter Brown",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "45",
+    "name": "Colby Sims",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "48",
+    "name": "Keoni Bolte",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "53",
+    "name": "Brady St. Onge",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 4
+   },
+   {
+    "num": "59",
+    "name": "Ian Zerecheck",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "78",
+    "name": "Ryan Crouse",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "85",
+    "name": "Landon Szazynski",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "86",
+    "name": "Sean Sullivan",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   }
+  ]
+ }
+}

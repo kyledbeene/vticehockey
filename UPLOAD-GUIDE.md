@@ -92,6 +92,10 @@ group,number,name,year,height,weight,shot,hometown
 
 The `group` column must be `forwards`, `defensemen`, or `goalies`. Write height as feet and inches without a quote mark, for example `6'1` (the page adds the inch mark for you). Rows display in the order they are saved, so keep players grouped together and sorted however you want them to appear.
 
+## Box scores
+
+Box scores appear on each game report page (and in the app) from `updates/<d2|d3>/box-scores/<game id>.json`. Scripts write these files, so there is nothing to type: D2 comes from the ACHA feed with the stats update, D3 from GameSheet. Add the highlights link in the `highlights` column of the games file.
+
 ## Game Reports
 
 Add one Markdown file to `updates/d2/game-reports` for each completed game. The file name must exactly match the game's `id` in `games.csv`, followed by `.md`.

@@ -1,0 +1,695 @@
+{
+ "id": "2026-09-18-lindenwood",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "USA Rink (NY)",
+ "attendance": 0,
+ "vtHome": false,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   2,
+   0,
+   1
+  ],
+  "opp": [
+   0,
+   3,
+   3
+  ]
+ },
+ "shots": {
+  "vt": [
+   10,
+   14,
+   12
+  ],
+  "opp": [
+   11,
+   25,
+   22
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   1,
+   7
+  ],
+  "opp": [
+   0,
+   4
+  ]
+ },
+ "pim": {
+  "vt": 10,
+  "opp": 16
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "5:22",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "assists": [
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    },
+    {
+     "num": "9",
+     "name": "Sean Mohr"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "12:09",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "assists": [
+    {
+     "num": "18",
+     "name": "Casey Reagan"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "5:20",
+   "team": "opp",
+   "num": "9",
+   "name": "Austin Meers",
+   "assists": [
+    {
+     "num": "88",
+     "name": "Brandon Catalano"
+    },
+    {
+     "num": "34",
+     "name": "Finnigan Greeley"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "11:14",
+   "team": "opp",
+   "num": "12",
+   "name": "Gage Vierzba",
+   "assists": [
+    {
+     "num": "72",
+     "name": "Nick Jones"
+    },
+    {
+     "num": "73",
+     "name": "Nick Puricelli"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "15:33",
+   "team": "opp",
+   "num": "15",
+   "name": "Jake Lange",
+   "assists": [],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "5:27",
+   "team": "opp",
+   "num": "16",
+   "name": "Lance Murray",
+   "assists": [
+    {
+     "num": "7",
+     "name": "Logan Millhausen"
+    },
+    {
+     "num": "22",
+     "name": "Easton Portner"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "8:22",
+   "team": "opp",
+   "num": "21",
+   "name": "Gavin Delfosse",
+   "assists": [
+    {
+     "num": "4",
+     "name": "Zachary Schwartz"
+    },
+    {
+     "num": "20",
+     "name": "Brock Hart"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "9:54",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "assists": [
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    },
+    {
+     "num": "21",
+     "name": "Gavin Nau"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "3",
+   "time": "16:02",
+   "team": "opp",
+   "num": "73",
+   "name": "Nick Puricelli",
+   "assists": [
+    {
+     "num": "72",
+     "name": "Nick Jones"
+    },
+    {
+     "num": "34",
+     "name": "Finnigan Greeley"
+    }
+   ],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "02:50",
+   "team": "vt",
+   "num": "2",
+   "name": "Bryan Rice",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "2",
+   "time": "06:18",
+   "team": "opp",
+   "num": "11",
+   "name": "Zac Maupin",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "2",
+   "time": "12:23",
+   "team": "opp",
+   "num": "13",
+   "name": "Ben Cameron",
+   "minutes": 2,
+   "call": "Elbowing"
+  },
+  {
+   "period": "2",
+   "time": "16:51",
+   "team": "opp",
+   "num": "34",
+   "name": "Finnigan Greeley",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "2",
+   "time": "17:32",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "minutes": 2,
+   "call": "Indirect Contact to the Head"
+  },
+  {
+   "period": "2",
+   "time": "19:04",
+   "team": "opp",
+   "num": "13",
+   "name": "Ben Cameron",
+   "minutes": 2,
+   "call": "Facemask"
+  },
+  {
+   "period": "2",
+   "time": "20:00",
+   "team": "opp",
+   "num": "20",
+   "name": "Brock Hart",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "3",
+   "time": "01:57",
+   "team": "vt",
+   "num": "27",
+   "name": "Dhruv Thakare",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "3",
+   "time": "06:33",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "3",
+   "time": "07:38",
+   "team": "opp",
+   "num": "13",
+   "name": "Ben Cameron",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "3",
+   "time": "09:11",
+   "team": "opp",
+   "num": "22",
+   "name": "Easton Portner",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "3",
+   "time": "16:02",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "16:02",
+   "team": "opp",
+   "num": "73",
+   "name": "Nick Puricelli",
+   "minutes": 2,
+   "call": "Roughing"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "33",
+    "name": "Tucker Forrest",
+    "toi": "60:00",
+    "sa": 58,
+    "ga": 6,
+    "sv": 52,
+    "result": "L"
+   }
+  ],
+  "opp": [
+   {
+    "num": "1",
+    "name": "Jordan Behnen",
+    "toi": "60:00",
+    "sa": 36,
+    "ga": 3,
+    "sv": 33,
+    "result": "W"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Justin Dantona",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "9",
+    "name": "Sean Mohr",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 2,
+    "a": 1,
+    "pts": 3,
+    "pim": 4
+   },
+   {
+    "num": "13",
+    "name": "Murphy Macleod",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Barrett Lunder",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Tyler Gordon",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Casey Reagan",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Hunter Day",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "20",
+    "name": "Tyler Skarka",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Albany Vaillant",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "29",
+    "name": "Marshall Campbell",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "4",
+    "name": "Zachary Schwartz",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "5",
+    "name": "Charles Wilson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Logan Millhausen",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "9",
+    "name": "Austin Meers",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Zac Maupin",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "12",
+    "name": "Gage Vierzba",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Ben Cameron",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 6
+   },
+   {
+    "num": "15",
+    "name": "Jake Lange",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Lance Murray",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "20",
+    "name": "Brock Hart",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "21",
+    "name": "Gavin Delfosse",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Easton Portner",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "24",
+    "name": "Ethan Christofferson",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "Theo Porter",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "28",
+    "name": "Carter Walby",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "34",
+    "name": "Finnigan Greeley",
+    "pos": "D",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "72",
+    "name": "Nick Jones",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "73",
+    "name": "Nick Puricelli",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "88",
+    "name": "Brandon Catalano",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   }
+  ]
+ }
+}

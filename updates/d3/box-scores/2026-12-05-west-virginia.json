@@ -1,0 +1,520 @@
+{
+ "id": "2026-12-05-west-virginia",
+ "source": "GameSheet",
+ "status": "Final",
+ "venue": "Lancerlot Sports Complex",
+ "attendance": 0,
+ "vtHome": true,
+ "clock": "remaining",
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   0,
+   0,
+   0
+  ],
+  "opp": [
+   0,
+   1,
+   2
+  ]
+ },
+ "shots": {
+  "vt": [
+   10,
+   11,
+   9
+  ],
+  "opp": [
+   12,
+   12,
+   13
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   0,
+   6
+  ],
+  "opp": [
+   1,
+   4
+  ]
+ },
+ "pim": {
+  "vt": 8,
+  "opp": 12
+ },
+ "goals": [
+  {
+   "period": "2",
+   "time": "02:05",
+   "team": "opp",
+   "num": "25",
+   "name": "Quentin Miske",
+   "assists": [
+    {
+     "num": "8",
+     "name": "Levi Lustig"
+    },
+    {
+     "num": "79",
+     "name": "Liam Dwyer"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "3",
+   "time": "09:26",
+   "team": "opp",
+   "num": "25",
+   "name": "Quentin Miske",
+   "assists": [],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "02:39",
+   "team": "opp",
+   "num": "3",
+   "name": "Geno Valenti",
+   "assists": [],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "15:05",
+   "team": "opp",
+   "num": "64",
+   "name": "Matthew Lestitian",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "1",
+   "time": "06:34",
+   "team": "opp",
+   "num": "64",
+   "name": "Matthew Lestitian",
+   "minutes": 2,
+   "call": "Boarding"
+  },
+  {
+   "period": "2",
+   "time": "15:32",
+   "team": "opp",
+   "num": "61",
+   "name": "Anthony Sanders",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "2",
+   "time": "07:05",
+   "team": "opp",
+   "num": "3",
+   "name": "Geno Valenti",
+   "minutes": 2,
+   "call": "Boarding"
+  },
+  {
+   "period": "2",
+   "time": "05:53",
+   "team": "vt",
+   "num": "8",
+   "name": "Colin Coakley",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "2",
+   "time": "02:44",
+   "team": "vt",
+   "num": "6",
+   "name": "Sam Hosier",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "2",
+   "time": "00:43",
+   "team": "vt",
+   "num": "7",
+   "name": "Taizo Cesari",
+   "minutes": 2,
+   "call": "Cross-Checking"
+  },
+  {
+   "period": "3",
+   "time": "18:58",
+   "team": "opp",
+   "num": "96",
+   "name": "Joey Catana",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "3",
+   "time": "12:08",
+   "team": "opp",
+   "num": "25",
+   "name": "Quentin Miske",
+   "minutes": 2,
+   "call": "Cross-Checking"
+  },
+  {
+   "period": "3",
+   "time": "08:37",
+   "team": "vt",
+   "num": "23",
+   "name": "Christopher Kube",
+   "minutes": 2,
+   "call": "Tripping"
+  }
+ ],
+ "goalies": {
+  "opp": [
+   {
+    "num": "32",
+    "name": "Joshua Ellenberger",
+    "toi": "60:00",
+    "sa": 30,
+    "ga": 0,
+    "sv": 30,
+    "result": "W"
+   }
+  ],
+  "vt": [
+   {
+    "num": "32",
+    "name": "Matthew Kohlhepp",
+    "toi": "60:00",
+    "sa": 37,
+    "ga": 3,
+    "sv": 34,
+    "result": "L"
+   }
+  ]
+ },
+ "skaters": {
+  "opp": [
+   {
+    "num": "3",
+    "name": "Geno Valenti",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "8",
+    "name": "Levi Lustig",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "9",
+    "name": "William Shannon",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Dominic Natosi",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Luke Napoli",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Christopher Rau",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Drew Allen",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "23",
+    "name": "Jack Pabst",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Alexander Macek",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "Quentin Miske",
+    "pos": "F",
+    "g": 2,
+    "a": 0,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "40",
+    "name": "Logan Jeffrey",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "47",
+    "name": "Haden Snyder",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "51",
+    "name": "Jacob Lestitian",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "55",
+    "name": "Brandon Dovey",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "61",
+    "name": "Anthony Sanders",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "64",
+    "name": "Matthew Lestitian",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 4
+   },
+   {
+    "num": "79",
+    "name": "Liam Dwyer",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "89",
+    "name": "Nico Kourtsis",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "96",
+    "name": "Joey Catana",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   }
+  ],
+  "vt": [
+   {
+    "num": "4",
+    "name": "Brody Nyitrai",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Sam Hosier",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "7",
+    "name": "Taizo Cesari",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "8",
+    "name": "Colin Coakley",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "9",
+    "name": "Nicholas Frantz",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Mason Skarka",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Joel Vizard",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Victor Doucet",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Thijs Bakker",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Jackson Benward",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Ryan Degnan",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "23",
+    "name": "Christopher Kube",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "24",
+    "name": "Brandon Anderson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "Joseph Piccolo",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "28",
+    "name": "Adam Turski",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ]
+ }
+}

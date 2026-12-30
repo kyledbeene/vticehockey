@@ -1,0 +1,640 @@
+{
+ "id": "2026-09-11-nc-state",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "Wake Competition Center (NC)",
+ "attendance": 850,
+ "vtHome": false,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   1,
+   1,
+   0
+  ],
+  "opp": [
+   2,
+   1,
+   1
+  ]
+ },
+ "shots": {
+  "vt": [
+   5,
+   15,
+   4
+  ],
+  "opp": [
+   10,
+   12,
+   15
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   0,
+   0
+  ],
+  "opp": [
+   0,
+   0
+  ]
+ },
+ "pim": {
+  "vt": 64,
+  "opp": 55
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "0:22",
+   "team": "opp",
+   "num": "9",
+   "name": "Gian Khani",
+   "assists": [
+    {
+     "num": "19",
+     "name": "Jack Ammons"
+    },
+    {
+     "num": "37",
+     "name": "Daniel Prazma"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "0:50",
+   "team": "vt",
+   "num": "16",
+   "name": "Jacob Wachtel",
+   "assists": [
+    {
+     "num": "21",
+     "name": "Gavin Nau"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "3:07",
+   "team": "opp",
+   "num": "16",
+   "name": "Noah Fitzsimons",
+   "assists": [
+    {
+     "num": "37",
+     "name": "Daniel Prazma"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "8:51",
+   "team": "opp",
+   "num": "19",
+   "name": "Jack Ammons",
+   "assists": [],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "10:52",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "assists": [
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    },
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "8:05",
+   "team": "opp",
+   "num": "19",
+   "name": "Jack Ammons",
+   "assists": [
+    {
+     "num": "37",
+     "name": "Daniel Prazma"
+    }
+   ],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "02:46",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "1",
+   "time": "08:34",
+   "team": "vt",
+   "num": "40",
+   "name": "Jackson Devivo",
+   "minutes": 15,
+   "call": "Major-Contact/Hit To The Head w/Game Misconduct"
+  },
+  {
+   "period": "1",
+   "time": "10:47",
+   "team": "opp",
+   "num": "28",
+   "name": "Jake Gifford",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "1",
+   "time": "18:06",
+   "team": "opp",
+   "num": "36",
+   "name": "Erik Dahlin",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "2",
+   "time": "03:08",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "minutes": 2,
+   "call": "Holding"
+  },
+  {
+   "period": "2",
+   "time": "03:08",
+   "team": "opp",
+   "num": "34",
+   "name": "Ian Buckley",
+   "minutes": 2,
+   "call": "Holding"
+  },
+  {
+   "period": "2",
+   "time": "11:59",
+   "team": "opp",
+   "num": "9",
+   "name": "Gian Khani",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "3",
+   "time": "15:34",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "minutes": 15,
+   "call": "Fighting-Major- w/Disqualification DQ"
+  },
+  {
+   "period": "3",
+   "time": "15:34",
+   "team": "vt",
+   "num": "18",
+   "name": "Casey Reagan",
+   "minutes": 15,
+   "call": "Fighting-Major- w/Disqualification DQ"
+  },
+  {
+   "period": "3",
+   "time": "15:34",
+   "team": "vt",
+   "num": "22",
+   "name": "Max Sullivan",
+   "minutes": 15,
+   "call": "Fighting-Major- w/Disqualification DQ"
+  },
+  {
+   "period": "3",
+   "time": "15:34",
+   "team": "opp",
+   "num": "10",
+   "name": "Ethan Hoover",
+   "minutes": 15,
+   "call": "Fighting-Major- w/Disqualification DQ"
+  },
+  {
+   "period": "3",
+   "time": "15:34",
+   "team": "opp",
+   "num": "37",
+   "name": "Daniel Prazma",
+   "minutes": 15,
+   "call": "Fighting-Major- w/Disqualification DQ"
+  },
+  {
+   "period": "3",
+   "time": "15:34",
+   "team": "opp",
+   "num": "26",
+   "name": "Jack Ray",
+   "minutes": 15,
+   "call": "Fighting-Major- w/Disqualification DQ"
+  },
+  {
+   "period": "3",
+   "time": "16:15",
+   "team": "opp",
+   "num": "36",
+   "name": "Erik Dahlin",
+   "minutes": 2,
+   "call": "Roughing"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "33",
+    "name": "Tucker Forrest",
+    "toi": "60:00",
+    "sa": 37,
+    "ga": 4,
+    "sv": 33,
+    "result": "L"
+   }
+  ],
+  "opp": [
+   {
+    "num": "33",
+    "name": "Pieter Bartelse",
+    "toi": "60:00",
+    "sa": 24,
+    "ga": 2,
+    "sv": 22,
+    "result": "W"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Justin Dantona",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Jackson Lages",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Cooper Reger",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 15
+   },
+   {
+    "num": "13",
+    "name": "Murphy Macleod",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Tyler Gordon",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Jacob Wachtel",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Casey Reagan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 15
+   },
+   {
+    "num": "19",
+    "name": "Hunter Day",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Max Sullivan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 15
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "40",
+    "name": "Jackson Devivo",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 15
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "4",
+    "name": "Jack Napieralski",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Lucas Collins",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Zachary Herman",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "9",
+    "name": "Gian Khani",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "10",
+    "name": "Ethan Hoover",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 15
+   },
+   {
+    "num": "11",
+    "name": "Reece Johnson",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Mason Payne",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Noah Fitzsimons",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Andrew Throndson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Jack Ammons",
+    "pos": "F",
+    "g": 2,
+    "a": 1,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "23",
+    "name": "Christian Butler",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Jake Lipani",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Jack Ray",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 15
+   },
+   {
+    "num": "27",
+    "name": "Nick Shook",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "28",
+    "name": "Jake Gifford",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "29",
+    "name": "Holden Koufman",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "34",
+    "name": "Ian Buckley",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "36",
+    "name": "Erik Dahlin",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 4
+   },
+   {
+    "num": "37",
+    "name": "Daniel Prazma",
+    "pos": "F",
+    "g": 0,
+    "a": 3,
+    "pts": 3,
+    "pim": 15
+   }
+  ]
+ }
+}

@@ -1,0 +1,570 @@
+{
+ "id": "2026-10-09-wake-forest",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "Winston-Salem Fairgrounds Annex",
+ "attendance": 100,
+ "vtHome": false,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   3,
+   2,
+   1
+  ],
+  "opp": [
+   0,
+   0,
+   1
+  ]
+ },
+ "shots": {
+  "vt": [
+   17,
+   21,
+   14
+  ],
+  "opp": [
+   6,
+   9,
+   9
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   0,
+   3
+  ],
+  "opp": [
+   1,
+   2
+  ]
+ },
+ "pim": {
+  "vt": 4,
+  "opp": 6
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "7:43",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "assists": [],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "8:08",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "assists": [],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "16:00",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "assists": [
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "4:01",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "assists": [
+    {
+     "num": "22",
+     "name": "Max Sullivan"
+    },
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "17:56",
+   "team": "vt",
+   "num": "15",
+   "name": "Tyler Gordon",
+   "assists": [
+    {
+     "num": "6",
+     "name": "Justin Dantona"
+    },
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "8:46",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "assists": [
+    {
+     "num": "42",
+     "name": "Ewan Andrew"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "12:56",
+   "team": "opp",
+   "num": "4",
+   "name": "Liam Corwen",
+   "assists": [
+    {
+     "num": "21",
+     "name": "Danny Mitchell"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "17:34",
+   "team": "opp",
+   "num": "20",
+   "name": "Evan Handler",
+   "minutes": 2,
+   "call": "Holding"
+  },
+  {
+   "period": "2",
+   "time": "13:39",
+   "team": "opp",
+   "num": "12",
+   "name": "Jett Lucas",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "3",
+   "time": "12:12",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "3",
+   "time": "16:54",
+   "team": "opp",
+   "num": "24",
+   "name": "Carson Daggs",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "3",
+   "time": "19:02",
+   "team": "vt",
+   "num": "40",
+   "name": "Jackson Devivo",
+   "minutes": 2,
+   "call": "Roughing"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "33",
+    "name": "Tucker Forrest",
+    "toi": "56:05",
+    "sa": 22,
+    "ga": 1,
+    "sv": 21,
+    "result": "W"
+   },
+   {
+    "num": "32",
+    "name": "Aidan Khazai",
+    "toi": "03:55",
+    "sa": 2,
+    "ga": 0,
+    "sv": 2,
+    "result": ""
+   }
+  ],
+  "opp": [
+   {
+    "num": "30",
+    "name": "Owen Polombo",
+    "toi": "60:00",
+    "sa": 52,
+    "ga": 6,
+    "sv": 46,
+    "result": "L"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "6",
+    "name": "Justin Dantona",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Jackson Lages",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Cooper Reger",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "9",
+    "name": "Sean Mohr",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 2,
+    "a": 1,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Murphy Macleod",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Tyler Gordon",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Jacob Wachtel",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Max Sullivan",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Albany Vaillant",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "40",
+    "name": "Jackson Devivo",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "2",
+    "name": "Kellan Danaher",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "4",
+    "name": "Liam Corwen",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "5",
+    "name": "Griffin Faherty",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Gabe Fasano",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Ross McKee",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Jett Lucas",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "13",
+    "name": "Eddie Kane",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Brandon Richardson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "17",
+    "name": "Tucker Camera",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Jake McCuskey",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "20",
+    "name": "Evan Handler",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "21",
+    "name": "Danny Mitchell",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Seth Dorfman",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Carson Daggs",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "25",
+    "name": "Jagger Lucas",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Brennan Carlin",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Luke Campanella",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "29",
+    "name": "Nic Azzarello",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ]
+ }
+}

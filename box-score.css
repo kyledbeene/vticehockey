@@ -1,0 +1,41 @@
+/* Box score on the game report page; follows the stats page tables. */
+.box-meta{color:var(--orange);font-size:11px;font-weight:700;letter-spacing:1.5px;margin:30px 0 0;text-transform:uppercase}
+.box-highlights{background:var(--orange);color:#111;display:inline-block;font-family:'Barlow Condensed',sans-serif;font-size:17px;font-weight:800;letter-spacing:1px;margin-top:18px;padding:13px 22px;text-transform:uppercase}
+.box-pair{display:grid;gap:24px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.box-section{margin-top:38px;min-width:0}
+.box-section-header{align-items:end;border-bottom:1px solid var(--line);display:flex;gap:16px;justify-content:space-between;padding-bottom:14px}
+.box-section-header h2{font-family:'Barlow Condensed',sans-serif;font-size:31px;margin:0;text-transform:uppercase}
+.box-section-header small{color:var(--muted);font-size:10px;font-weight:700;letter-spacing:1px;text-align:right;text-transform:uppercase}
+.box-section h3{color:var(--orange);font-family:'Barlow Condensed',sans-serif;font-size:19px;letter-spacing:1px;margin:22px 0 10px;text-transform:uppercase}
+.box-table-wrap{overflow-x:auto}
+.box-table{border-collapse:collapse;width:100%}
+.box-table th{background:var(--panel-2);color:var(--muted);font-size:10px;font-weight:700;letter-spacing:1px;padding:12px 10px;text-align:center;text-transform:uppercase;white-space:nowrap}
+.box-table td{background:var(--panel);border-top:1px solid var(--line);font-family:'Barlow Condensed',sans-serif;font-size:17px;padding:12px 10px;text-align:center}
+.box-table th:first-child,.box-table td:first-child{text-align:left}
+.box-table td:first-child{font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;white-space:nowrap}
+.box-players{min-width:520px}
+.box-players th:first-child{width:45%}
+.box-num{color:var(--orange)}
+.box-team{font-weight:700}
+.box-team.vt{color:var(--orange)}
+.box-plays{list-style:none;margin:0;padding:0}
+.box-plays li{align-items:center;background:var(--panel);border-left:3px solid var(--line);border-top:1px solid var(--line);display:grid;gap:14px;grid-template-columns:52px minmax(0,1fr) auto;padding:13px 16px}
+.box-plays li.vt{border-left-color:var(--orange)}
+.box-time{color:var(--muted);font-family:'Barlow Condensed',sans-serif;font-size:17px}
+.box-plays strong{font-size:13px}
+.box-plays em{border:1px solid var(--line);color:var(--orange);font-size:9px;font-style:normal;font-weight:700;margin-left:5px;padding:2px 5px}
+.box-assists{color:var(--muted);display:block;font-size:12px;margin-top:3px}
+.box-plays .box-team{font-family:'Barlow Condensed',sans-serif;font-size:14px;letter-spacing:1px;text-align:right;text-transform:uppercase}
+.box-none,.box-source{color:var(--muted);font-size:12px}
+.box-source{margin-top:18px}
+.report-page.has-box .report-panel:has(.report-body:empty){display:none}
+@media(max-width:760px){
+  .box-pair{grid-template-columns:minmax(0,1fr);gap:0}
+  .box-section-header{display:block}
+  .box-section-header small{display:block;margin-top:6px;text-align:left}
+  .box-plays li{gap:10px;grid-template-columns:44px minmax(0,1fr);padding:12px}
+  .box-plays .box-team{grid-column:2;text-align:left}
+  .box-table th,.box-table td{padding:10px 6px}
+  .box-players{min-width:440px}
+  .box-lines td:first-child{white-space:normal}
+}

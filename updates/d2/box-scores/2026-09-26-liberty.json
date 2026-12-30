@@ -1,0 +1,715 @@
+{
+ "id": "2026-09-26-liberty",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "Lancerlot Sports Complex",
+ "attendance": 0,
+ "vtHome": true,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   3,
+   0,
+   1
+  ],
+  "opp": [
+   3,
+   2,
+   2
+  ]
+ },
+ "shots": {
+  "vt": [
+   15,
+   7,
+   15
+  ],
+  "opp": [
+   21,
+   15,
+   17
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   2,
+   8
+  ],
+  "opp": [
+   1,
+   3
+  ]
+ },
+ "pim": {
+  "vt": 8,
+  "opp": 16
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "1:15",
+   "team": "opp",
+   "num": "13",
+   "name": "Jack Hanna",
+   "assists": [
+    {
+     "num": "91",
+     "name": "Seth Huygen"
+    },
+    {
+     "num": "27",
+     "name": "Drake Perham"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "3:05",
+   "team": "vt",
+   "num": "22",
+   "name": "Max Sullivan",
+   "assists": [
+    {
+     "num": "8",
+     "name": "Cooper Reger"
+    },
+    {
+     "num": "6",
+     "name": "Justin Dantona"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "5:14",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "assists": [
+    {
+     "num": "3",
+     "name": "Ethan Garlock"
+    },
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "1",
+   "time": "9:38",
+   "team": "opp",
+   "num": "18",
+   "name": "Christian Houser",
+   "assists": [
+    {
+     "num": "15",
+     "name": "Holden Ward"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "12:15",
+   "team": "opp",
+   "num": "7",
+   "name": "Anthony Emme",
+   "assists": [
+    {
+     "num": "22",
+     "name": "Boaz Sochaczevski"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "15:11",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "assists": [
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    },
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "2",
+   "time": "0:09",
+   "team": "opp",
+   "num": "2",
+   "name": "Hoyt Sorensen",
+   "assists": [],
+   "tags": [
+    "SH"
+   ]
+  },
+  {
+   "period": "2",
+   "time": "9:54",
+   "team": "opp",
+   "num": "3",
+   "name": "Luke Russell",
+   "assists": [
+    {
+     "num": "26",
+     "name": "Cooper Fredericks"
+    },
+    {
+     "num": "20",
+     "name": "John Danks"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "2:58",
+   "team": "vt",
+   "num": "24",
+   "name": "Albany Vaillant",
+   "assists": [
+    {
+     "num": "2",
+     "name": "Bryan Rice"
+    },
+    {
+     "num": "6",
+     "name": "Justin Dantona"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "8:14",
+   "team": "opp",
+   "num": "11",
+   "name": "Chase Klute",
+   "assists": [
+    {
+     "num": "18",
+     "name": "Christian Houser"
+    },
+    {
+     "num": "15",
+     "name": "Holden Ward"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "3",
+   "time": "14:37",
+   "team": "opp",
+   "num": "91",
+   "name": "Seth Huygen",
+   "assists": [],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "04:43",
+   "team": "opp",
+   "num": "11",
+   "name": "Chase Klute",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "1",
+   "time": "14:53",
+   "team": "opp",
+   "num": "91",
+   "name": "Seth Huygen",
+   "minutes": 2,
+   "call": "Indirect Contact to the Head"
+  },
+  {
+   "period": "1",
+   "time": "16:27",
+   "team": "opp",
+   "num": "3",
+   "name": "Luke Russell",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "1",
+   "time": "16:49",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "minutes": 2,
+   "call": "Holding"
+  },
+  {
+   "period": "2",
+   "time": "03:58",
+   "team": "opp",
+   "num": "91",
+   "name": "Seth Huygen",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "2",
+   "time": "06:25",
+   "team": "opp",
+   "num": "91",
+   "name": "Seth Huygen",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "2",
+   "time": "19:28",
+   "team": "opp",
+   "num": "20",
+   "name": "John Danks",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "3",
+   "time": "06:15",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "11:42",
+   "team": "opp",
+   "num": "28",
+   "name": "Jacob Peterson",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "3",
+   "time": "14:37",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "minutes": 2,
+   "call": "Unsportsmanlike Conduct/Player to Player MINOR"
+  },
+  {
+   "period": "3",
+   "time": "17:15",
+   "team": "opp",
+   "num": "91",
+   "name": "Seth Huygen",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "17:15",
+   "team": "vt",
+   "num": "27",
+   "name": "Dhruv Thakare",
+   "minutes": 2,
+   "call": "Roughing"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "31",
+    "name": "Wyatt Cleveland",
+    "toi": "60:00",
+    "sa": 53,
+    "ga": 7,
+    "sv": 46,
+    "result": "L"
+   }
+  ],
+  "opp": [
+   {
+    "num": "72",
+    "name": "CJ Sehlke",
+    "toi": "60:00",
+    "sa": 37,
+    "ga": 4,
+    "sv": 33,
+    "result": "W"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Justin Dantona",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Jackson Lages",
+    "pos": "D",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Cooper Reger",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "13",
+    "name": "Murphy Macleod",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Jacob Wachtel",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Hunter Day",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "20",
+    "name": "Tyler Skarka",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Max Sullivan",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Albany Vaillant",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "40",
+    "name": "Jackson Devivo",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "2",
+    "name": "Hoyt Sorensen",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "Luke Russell",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "7",
+    "name": "Anthony Emme",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Chase Klute",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "12",
+    "name": "Ben Kovac",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Jack Hanna",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Caleb Berkenkotter",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Holden Ward",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Christian Houser",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "20",
+    "name": "John Danks",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "21",
+    "name": "Sean Wiedeman",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Boaz Sochaczevski",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "23",
+    "name": "Theo Priem",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Glen Farmer",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "Ben Larson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Cooper Fredericks",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Drake Perham",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "28",
+    "name": "Jacob Peterson",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "91",
+    "name": "Seth Huygen",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 8
+   }
+  ]
+ }
+}

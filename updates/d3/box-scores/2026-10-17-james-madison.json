@@ -1,0 +1,559 @@
+{
+ "id": "2026-10-17-james-madison",
+ "source": "GameSheet",
+ "status": "Final",
+ "venue": "Lancerlot Sports Complex",
+ "attendance": 0,
+ "vtHome": true,
+ "clock": "remaining",
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   0,
+   4,
+   1
+  ],
+  "opp": [
+   0,
+   0,
+   0
+  ]
+ },
+ "shots": {
+  "vt": [
+   19,
+   21,
+   25
+  ],
+  "opp": [
+   11,
+   12,
+   8
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   0,
+   0
+  ],
+  "opp": [
+   0,
+   0
+  ]
+ },
+ "pim": {
+  "vt": 8,
+  "opp": 6
+ },
+ "goals": [
+  {
+   "period": "2",
+   "time": "17:35",
+   "team": "vt",
+   "num": "9",
+   "name": "Nicholas Frantz",
+   "assists": [
+    {
+     "num": "22",
+     "name": "Ryan Degnan"
+    },
+    {
+     "num": "14",
+     "name": "Grayson Winkler"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "16:50",
+   "team": "vt",
+   "num": "4",
+   "name": "Brody Nyitrai",
+   "assists": [
+    {
+     "num": "13",
+     "name": "Victor Doucet"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "12:05",
+   "team": "vt",
+   "num": "7",
+   "name": "Taizo Cesari",
+   "assists": [
+    {
+     "num": "2",
+     "name": "Caelan Rea"
+    },
+    {
+     "num": "11",
+     "name": "Austin Hryn"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "05:59",
+   "team": "vt",
+   "num": "12",
+   "name": "Joel Vizard",
+   "assists": [
+    {
+     "num": "18",
+     "name": "Colm Mulhall"
+    },
+    {
+     "num": "21",
+     "name": "Dean Hryn"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "00:51",
+   "team": "vt",
+   "num": "9",
+   "name": "Nicholas Frantz",
+   "assists": [
+    {
+     "num": "28",
+     "name": "Adam Turski"
+    },
+    {
+     "num": "18",
+     "name": "Colm Mulhall"
+    }
+   ],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "2",
+   "time": "11:06",
+   "team": "opp",
+   "num": "73",
+   "name": "Cedar Veleas",
+   "minutes": 2,
+   "call": "Cross-Checking"
+  },
+  {
+   "period": "2",
+   "time": "05:59",
+   "team": "vt",
+   "num": "12",
+   "name": "Joel Vizard",
+   "minutes": 2,
+   "call": "Unsportsmanlike Conduct - Bench"
+  },
+  {
+   "period": "2",
+   "time": "03:59",
+   "team": "vt",
+   "num": "11",
+   "name": "Austin Hryn",
+   "minutes": 2,
+   "call": "High-Sticking"
+  },
+  {
+   "period": "3",
+   "time": "18:59",
+   "team": "vt",
+   "num": "11",
+   "name": "Austin Hryn",
+   "minutes": 2,
+   "call": "Cross-Checking"
+  },
+  {
+   "period": "3",
+   "time": "18:59",
+   "team": "vt",
+   "num": "11",
+   "name": "Austin Hryn",
+   "minutes": 2,
+   "call": "Cross-Checking"
+  },
+  {
+   "period": "3",
+   "time": "11:05",
+   "team": "opp",
+   "num": "71",
+   "name": "Henry Lysiak",
+   "minutes": 2,
+   "call": "Cross-Checking"
+  },
+  {
+   "period": "3",
+   "time": "03:50",
+   "team": "opp",
+   "num": "61",
+   "name": "Matthew Kaiser",
+   "minutes": 2,
+   "call": "Cross-Checking"
+  }
+ ],
+ "goalies": {
+  "opp": [
+   {
+    "num": "35",
+    "name": "Andrew Nicholas",
+    "toi": "60:00",
+    "sa": 65,
+    "ga": 5,
+    "sv": 60,
+    "result": "L"
+   }
+  ],
+  "vt": [
+   {
+    "num": "31",
+    "name": "Liam Conry",
+    "toi": "60:00",
+    "sa": 31,
+    "ga": 0,
+    "sv": 31,
+    "result": "W"
+   }
+  ]
+ },
+ "skaters": {
+  "opp": [
+   {
+    "num": "2",
+    "name": "Connor Bultema",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "5",
+    "name": "Henry Boarman",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Eric Nelson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Grayson Davis",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Teddy Stettinius",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Keldon Maoury",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Sam Tipton",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "23",
+    "name": "James Peters",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "43",
+    "name": "Raphael Foster",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "47",
+    "name": "Mason Fullerton",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "59",
+    "name": "Joseph Szarek",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "60",
+    "name": "Thomas Perrotti",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "61",
+    "name": "Matthew Kaiser",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "71",
+    "name": "Henry Lysiak",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "73",
+    "name": "Cedar Veleas",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "77",
+    "name": "Michael Szarek",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "88",
+    "name": "Zachary Sturm",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "89",
+    "name": "Luke Henry",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "92",
+    "name": "Colby Walker",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ],
+  "vt": [
+   {
+    "num": "2",
+    "name": "Caelan Rea",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "4",
+    "name": "Brody Nyitrai",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Sam Hosier",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Taizo Cesari",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "9",
+    "name": "Nicholas Frantz",
+    "pos": "F",
+    "g": 2,
+    "a": 0,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Austin Hryn",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 6
+   },
+   {
+    "num": "12",
+    "name": "Joel Vizard",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "13",
+    "name": "Victor Doucet",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Grayson Winkler",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Thijs Bakker",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "17",
+    "name": "Lester Benitez",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Colm Mulhall",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Dean Hryn",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Ryan Degnan",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Brandon Anderson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "Joseph Piccolo",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "28",
+    "name": "Adam Turski",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   }
+  ]
+ }
+}

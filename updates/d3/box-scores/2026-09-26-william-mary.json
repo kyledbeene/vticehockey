@@ -1,0 +1,550 @@
+{
+ "id": "2026-09-26-william-mary",
+ "source": "GameSheet",
+ "status": "Final OT/SO",
+ "venue": "Lancerlot Sports Complex Main Rink",
+ "attendance": 0,
+ "vtHome": true,
+ "clock": "remaining",
+ "periods": [
+  "1",
+  "2",
+  "3",
+  "OT",
+  "SO"
+ ],
+ "score": {
+  "vt": [
+   1,
+   2,
+   1,
+   0,
+   0
+  ],
+  "opp": [
+   1,
+   0,
+   3,
+   0,
+   1
+  ]
+ },
+ "shots": {
+  "vt": [
+   12,
+   14,
+   10,
+   4
+  ],
+  "opp": [
+   10,
+   8,
+   13,
+   2
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   0,
+   0
+  ],
+  "opp": [
+   0,
+   0
+  ]
+ },
+ "pim": {
+  "vt": 4,
+  "opp": 4
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "19:16",
+   "team": "vt",
+   "num": "7",
+   "name": "Taizo Cesari",
+   "assists": [
+    {
+     "num": "4",
+     "name": "Brody Nyitrai"
+    },
+    {
+     "num": "23",
+     "name": "Christopher Kube"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "19:07",
+   "team": "opp",
+   "num": "4",
+   "name": "Owen Clifford",
+   "assists": [
+    {
+     "num": "22",
+     "name": "Jared Kensick"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "17:29",
+   "team": "vt",
+   "num": "22",
+   "name": "Ryan Degnan",
+   "assists": [],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "09:49",
+   "team": "vt",
+   "num": "23",
+   "name": "Christopher Kube",
+   "assists": [
+    {
+     "num": "4",
+     "name": "Brody Nyitrai"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "16:15",
+   "team": "opp",
+   "num": "4",
+   "name": "Owen Clifford",
+   "assists": [
+    {
+     "num": "6",
+     "name": "Easton Ford"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "13:03",
+   "team": "opp",
+   "num": "22",
+   "name": "Jared Kensick",
+   "assists": [
+    {
+     "num": "6",
+     "name": "Easton Ford"
+    },
+    {
+     "num": "14",
+     "name": "Tyler Golod"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "11:35",
+   "team": "vt",
+   "num": "4",
+   "name": "Brody Nyitrai",
+   "assists": [],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "05:02",
+   "team": "opp",
+   "num": "4",
+   "name": "Owen Clifford",
+   "assists": [
+    {
+     "num": "29",
+     "name": "Oz Sacks"
+    },
+    {
+     "num": "22",
+     "name": "Jared Kensick"
+    }
+   ],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "05:21",
+   "team": "opp",
+   "num": "77",
+   "name": "Benjamin Tescher",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "2",
+   "time": "18:12",
+   "team": "opp",
+   "num": "18",
+   "name": "Luka Dix",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "3",
+   "time": "17:57",
+   "team": "vt",
+   "num": "27",
+   "name": "Tyler Ng",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "3",
+   "time": "05:52",
+   "team": "vt",
+   "num": "21",
+   "name": "Dean Hryn",
+   "minutes": 2,
+   "call": "Roughing"
+  }
+ ],
+ "goalies": {
+  "opp": [
+   {
+    "num": "1",
+    "name": "Camden Siwik",
+    "toi": "65:00",
+    "sa": 40,
+    "ga": 4,
+    "sv": 36,
+    "result": "W"
+   }
+  ],
+  "vt": [
+   {
+    "num": "30",
+    "name": "Dante Dilegge",
+    "toi": "65:00",
+    "sa": 33,
+    "ga": 4,
+    "sv": 29,
+    "result": "L"
+   }
+  ]
+ },
+ "skaters": {
+  "opp": [
+   {
+    "num": "2",
+    "name": "John Glasow",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "4",
+    "name": "Owen Clifford",
+    "pos": "F",
+    "g": 3,
+    "a": 0,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "5",
+    "name": "Ryder Wilson",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Easton Ford",
+    "pos": "D",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Jack Orensky",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Tyler Golod",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Luka Dix",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "22",
+    "name": "Jared Kensick",
+    "pos": "F",
+    "g": 1,
+    "a": 2,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "Matthew Herzfeld",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Thomas Decareau",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "29",
+    "name": "Oz Sacks",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "37",
+    "name": "Sam Lukas",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "43",
+    "name": "Luke Risser",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "67",
+    "name": "Brighton Rabin",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "77",
+    "name": "Benjamin Tescher",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   }
+  ],
+  "vt": [
+   {
+    "num": "4",
+    "name": "Brody Nyitrai",
+    "pos": "F",
+    "g": 1,
+    "a": 2,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "5",
+    "name": "Tyler Simo",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Sam Hosier",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Taizo Cesari",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Colin Coakley",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "9",
+    "name": "Nicholas Frantz",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Joel Vizard",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Victor Doucet",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Grayson Winkler",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Thijs Bakker",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Colm Mulhall",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "20",
+    "name": "Logan Pearle",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Dean Hryn",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "22",
+    "name": "Ryan Degnan",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "23",
+    "name": "Christopher Kube",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Brandon Anderson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "Joseph Piccolo",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Alexander Mallios",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Tyler Ng",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   }
+  ]
+ }
+}

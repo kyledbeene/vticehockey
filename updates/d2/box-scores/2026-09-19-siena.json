@@ -1,0 +1,677 @@
+{
+ "id": "2026-09-19-siena",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "1980 Herb Brooks Arena (NY)",
+ "attendance": 0,
+ "vtHome": false,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   1,
+   3,
+   1
+  ],
+  "opp": [
+   2,
+   1,
+   1
+  ]
+ },
+ "shots": {
+  "vt": [
+   5,
+   11,
+   5
+  ],
+  "opp": [
+   4,
+   5,
+   6
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   1,
+   3
+  ],
+  "opp": [
+   1,
+   8
+  ]
+ },
+ "pim": {
+  "vt": 18,
+  "opp": 8
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "4:16",
+   "team": "opp",
+   "num": "8",
+   "name": "Daalten Demarsh",
+   "assists": [
+    {
+     "num": "12",
+     "name": "Camren Mance"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "12:16",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "assists": [
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    },
+    {
+     "num": "3",
+     "name": "Ethan Garlock"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "13:28",
+   "team": "opp",
+   "num": "24",
+   "name": "Dominick Oppedisano",
+   "assists": [
+    {
+     "num": "33",
+     "name": "Braden King"
+    },
+    {
+     "num": "18",
+     "name": "Luke Kurdziolek"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "1:09",
+   "team": "vt",
+   "num": "40",
+   "name": "Jackson Devivo",
+   "assists": [
+    {
+     "num": "21",
+     "name": "Gavin Nau"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "2:20",
+   "team": "vt",
+   "num": "42",
+   "name": "Ewan Andrew",
+   "assists": [
+    {
+     "num": "27",
+     "name": "Dhruv Thakare"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "15:28",
+   "team": "vt",
+   "num": "2",
+   "name": "Bryan Rice",
+   "assists": [
+    {
+     "num": "3",
+     "name": "Ethan Garlock"
+    },
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "2",
+   "time": "19:09",
+   "team": "opp",
+   "num": "14",
+   "name": "Luke Tropeano",
+   "assists": [
+    {
+     "num": "28",
+     "name": "Will Pipher"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "6:21",
+   "team": "vt",
+   "num": "24",
+   "name": "Albany Vaillant",
+   "assists": [
+    {
+     "num": "19",
+     "name": "Hunter Day"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "14:41",
+   "team": "opp",
+   "num": "10",
+   "name": "Patrick Stamm",
+   "assists": [
+    {
+     "num": "24",
+     "name": "Dominick Oppedisano"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "13:28",
+   "team": "vt",
+   "num": "2",
+   "name": "Bryan Rice",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "1",
+   "time": "16:15",
+   "team": "opp",
+   "num": "8",
+   "name": "Daalten Demarsh",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "2",
+   "time": "03:15",
+   "team": "vt",
+   "num": "2",
+   "name": "Bryan Rice",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "2",
+   "time": "12:31",
+   "team": "vt",
+   "num": "21",
+   "name": "Gavin Nau",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "2",
+   "time": "13:39",
+   "team": "opp",
+   "num": "24",
+   "name": "Dominick Oppedisano",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "2",
+   "time": "15:01",
+   "team": "vt",
+   "num": "21",
+   "name": "Gavin Nau",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "15:01",
+   "team": "opp",
+   "num": "21",
+   "name": "Kaeden Wood",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "2",
+   "time": "15:01",
+   "team": "opp",
+   "num": "21",
+   "name": "Kaeden Wood",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "01:50",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "3",
+   "time": "03:20",
+   "team": "vt",
+   "num": "40",
+   "name": "Jackson Devivo",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "3",
+   "time": "09:19",
+   "team": "vt",
+   "num": "40",
+   "name": "Jackson Devivo",
+   "minutes": 2,
+   "call": "Boarding"
+  },
+  {
+   "period": "3",
+   "time": "13:33",
+   "team": "vt",
+   "num": "19",
+   "name": "Hunter Day",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "14:41",
+   "team": "vt",
+   "num": "",
+   "name": "Bench",
+   "minutes": 2,
+   "call": "Bench Minor-Protocol Violation"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "31",
+    "name": "Wyatt Cleveland",
+    "toi": "60:00",
+    "sa": 15,
+    "ga": 4,
+    "sv": 11,
+    "result": "W"
+   }
+  ],
+  "opp": [
+   {
+    "num": "31",
+    "name": "Neil Roarty",
+    "toi": "59:13",
+    "sa": 21,
+    "ga": 5,
+    "sv": 16,
+    "result": "L"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 4
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Justin Dantona",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Jackson Lages",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Murphy Macleod",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Tyler Gordon",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Casey Reagan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Hunter Day",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 4
+   },
+   {
+    "num": "22",
+    "name": "Max Sullivan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Albany Vaillant",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "William Linardakis",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "40",
+    "name": "Jackson Devivo",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 4
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "4",
+    "name": "Hayden Mcguigan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "5",
+    "name": "Brian Tonkovich",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Aidan Donohue",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Daalten Demarsh",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "10",
+    "name": "Patrick Stamm",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Matthew King",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Camren Mance",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Alex Fiermonte",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Luke Tropeano",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Brody Nighan",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "17",
+    "name": "Tim Robinson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Luke Kurdziolek",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Kaeden Wood",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 4
+   },
+   {
+    "num": "22",
+    "name": "Danny Wiese",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Dominick Oppedisano",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "25",
+    "name": "Todd Sousa",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "28",
+    "name": "Will Pipher",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "33",
+    "name": "Braden King",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   }
+  ]
+ }
+}

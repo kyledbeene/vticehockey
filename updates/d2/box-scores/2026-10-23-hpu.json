@@ -1,0 +1,739 @@
+{
+ "id": "2026-10-23-hpu",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "Greensboro Ice House",
+ "attendance": 0,
+ "vtHome": false,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   1,
+   1,
+   2
+  ],
+  "opp": [
+   0,
+   0,
+   1
+  ]
+ },
+ "shots": {
+  "vt": [
+   1,
+   25,
+   23
+  ],
+  "opp": [
+   25,
+   20,
+   22
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   0,
+   0
+  ],
+  "opp": [
+   0,
+   0
+  ]
+ },
+ "pim": {
+  "vt": 45,
+  "opp": 34
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "3:36",
+   "team": "vt",
+   "num": "7",
+   "name": "Jackson Lages",
+   "assists": [
+    {
+     "num": "21",
+     "name": "Gavin Nau"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "12:59",
+   "team": "vt",
+   "num": "7",
+   "name": "Jackson Lages",
+   "assists": [
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    },
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "7:07",
+   "team": "opp",
+   "num": "23",
+   "name": "Graedon Fair",
+   "assists": [
+    {
+     "num": "65",
+     "name": "Ryan Beanland"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "8:33",
+   "team": "vt",
+   "num": "2",
+   "name": "Bryan Rice",
+   "assists": [
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "13:10",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "assists": [
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    },
+    {
+     "num": "2",
+     "name": "Bryan Rice"
+    }
+   ],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "01:56",
+   "team": "opp",
+   "num": "36",
+   "name": "Peter Cross",
+   "minutes": 2,
+   "call": "Kneeing"
+  },
+  {
+   "period": "1",
+   "time": "02:12",
+   "team": "vt",
+   "num": "2",
+   "name": "Bryan Rice",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "1",
+   "time": "03:01",
+   "team": "opp",
+   "num": "19",
+   "name": "Lakin Glessner",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "1",
+   "time": "06:03",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "1",
+   "time": "14:04",
+   "team": "vt",
+   "num": "25",
+   "name": "William Linardakis",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "1",
+   "time": "14:36",
+   "team": "opp",
+   "num": "65",
+   "name": "Ryan Beanland",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "2",
+   "time": "00:00",
+   "team": "vt",
+   "num": "33",
+   "name": "Tucker Forrest",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "00:00",
+   "team": "opp",
+   "num": "41",
+   "name": "Josh Weig",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "16:32",
+   "team": "vt",
+   "num": "22",
+   "name": "Max Sullivan",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "3",
+   "time": "00:18",
+   "team": "opp",
+   "num": "73",
+   "name": "Joey Riggio",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "3",
+   "time": "02:23",
+   "team": "opp",
+   "num": "6",
+   "name": "Jonny English",
+   "minutes": 2,
+   "call": "Holding"
+  },
+  {
+   "period": "3",
+   "time": "03:45",
+   "team": "opp",
+   "num": "59",
+   "name": "Joe DiMartino",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "3",
+   "time": "07:52",
+   "team": "opp",
+   "num": "59",
+   "name": "Joe DiMartino",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "3",
+   "time": "12:30",
+   "team": "opp",
+   "num": "6",
+   "name": "Jonny English",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "13:46",
+   "team": "vt",
+   "num": "21",
+   "name": "Gavin Nau",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "3",
+   "time": "14:15",
+   "team": "vt",
+   "num": "7",
+   "name": "Jackson Lages",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "3",
+   "time": "14:15",
+   "team": "opp",
+   "num": "61",
+   "name": "Cam Anderson",
+   "minutes": 2,
+   "call": "High Sticking"
+  },
+  {
+   "period": "3",
+   "time": "18:31",
+   "team": "vt",
+   "num": "25",
+   "name": "William Linardakis",
+   "minutes": 10,
+   "call": "Unsportsmanlike Conduct/Player to Official MISCONDUCT"
+  },
+  {
+   "period": "3",
+   "time": "18:31",
+   "team": "opp",
+   "num": "19",
+   "name": "Lakin Glessner",
+   "minutes": 10,
+   "call": "Unsportsmanlike Conduct/Player to Official MISCONDUCT"
+  },
+  {
+   "period": "3",
+   "time": "18:44",
+   "team": "vt",
+   "num": "33",
+   "name": "Tucker Forrest",
+   "minutes": 15,
+   "call": "Abuse of Officials (Physical) with Disqualification DQ"
+  },
+  {
+   "period": "3",
+   "time": "18:44",
+   "team": "vt",
+   "num": "21",
+   "name": "Gavin Nau",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "18:44",
+   "team": "vt",
+   "num": "18",
+   "name": "Casey Reagan",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "18:44",
+   "team": "vt",
+   "num": "27",
+   "name": "Dhruv Thakare",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "18:44",
+   "team": "opp",
+   "num": "73",
+   "name": "Joey Riggio",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "18:44",
+   "team": "opp",
+   "num": "7",
+   "name": "Anthony Sasso",
+   "minutes": 2,
+   "call": "Roughing"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "33",
+    "name": "Tucker Forrest",
+    "toi": "58:44",
+    "sa": 64,
+    "ga": 1,
+    "sv": 63,
+    "result": "W"
+   },
+   {
+    "num": "31",
+    "name": "Wyatt Cleveland",
+    "toi": "01:16",
+    "sa": 3,
+    "ga": 0,
+    "sv": 3,
+    "result": ""
+   }
+  ],
+  "opp": [
+   {
+    "num": "30",
+    "name": "Matt Carter",
+    "toi": "60:00",
+    "sa": 49,
+    "ga": 4,
+    "sv": 45,
+    "result": "L"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Justin Dantona",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Jackson Lages",
+    "pos": "D",
+    "g": 2,
+    "a": 2,
+    "pts": 4,
+    "pim": 2
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "13",
+    "name": "Murphy Macleod",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Tyler Gordon",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Jacob Wachtel",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Casey Reagan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 4
+   },
+   {
+    "num": "22",
+    "name": "Max Sullivan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "24",
+    "name": "Albany Vaillant",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "William Linardakis",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 12
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "40",
+    "name": "Jackson Devivo",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "2",
+    "name": "Richard Bova",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "Finley Patrick",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Jonny English",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 4
+   },
+   {
+    "num": "7",
+    "name": "Anthony Sasso",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "13",
+    "name": "Liam Donahue",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "17",
+    "name": "Chris Cacciatore",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Lakin Glessner",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 12
+   },
+   {
+    "num": "23",
+    "name": "Graedon Fair",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Gavin Carey",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "36",
+    "name": "Peter Cross",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "41",
+    "name": "Josh Weig",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "44",
+    "name": "Jack Hutchins",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "51",
+    "name": "Mason Glover",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "59",
+    "name": "Joe DiMartino",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 4
+   },
+   {
+    "num": "61",
+    "name": "Cam Anderson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "65",
+    "name": "Ryan Beanland",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "73",
+    "name": "Joey Riggio",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 4
+   },
+   {
+    "num": "91",
+    "name": "Landon Albano",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "92",
+    "name": "Colin Carey",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ]
+ }
+}

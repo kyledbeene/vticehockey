@@ -1,0 +1,613 @@
+{
+ "id": "2026-11-20-south-carolina",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "Truist Field (NC)",
+ "attendance": 0,
+ "vtHome": true,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   0,
+   1,
+   1
+  ],
+  "opp": [
+   0,
+   2,
+   1
+  ]
+ },
+ "shots": {
+  "vt": [
+   11,
+   18,
+   20
+  ],
+  "opp": [
+   8,
+   13,
+   8
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   0,
+   0
+  ],
+  "opp": [
+   0,
+   0
+  ]
+ },
+ "pim": {
+  "vt": 8,
+  "opp": 14
+ },
+ "goals": [
+  {
+   "period": "2",
+   "time": "9:26",
+   "team": "opp",
+   "num": "8",
+   "name": "Lucas Van Mullen",
+   "assists": [
+    {
+     "num": "9",
+     "name": "Nick Argento"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "15:57",
+   "team": "opp",
+   "num": "2",
+   "name": "Aiden Dunphy",
+   "assists": [
+    {
+     "num": "6",
+     "name": "Tommy Marvin"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "16:12",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "assists": [
+    {
+     "num": "3",
+     "name": "Ethan Garlock"
+    },
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "3:47",
+   "team": "opp",
+   "num": "3",
+   "name": "James Chase",
+   "assists": [
+    {
+     "num": "6",
+     "name": "Tommy Marvin"
+    },
+    {
+     "num": "9",
+     "name": "Nick Argento"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "16:36",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "assists": [
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    }
+   ],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "12:41",
+   "team": "opp",
+   "num": "3",
+   "name": "James Chase",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "1",
+   "time": "12:41",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "11:03",
+   "team": "opp",
+   "num": "19",
+   "name": "Owen Newnam",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "15:25",
+   "team": "vt",
+   "num": "14",
+   "name": "Johann Verheem",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "2",
+   "time": "16:37",
+   "team": "opp",
+   "num": "3",
+   "name": "James Chase",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "16:37",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "minutes": 2,
+   "call": "Checking From Behind"
+  },
+  {
+   "period": "2",
+   "time": "16:37",
+   "team": "vt",
+   "num": "8",
+   "name": "Cooper Reger",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "04:51",
+   "team": "opp",
+   "num": "12",
+   "name": "Thomas Gunderson",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "3",
+   "time": "04:51",
+   "team": "opp",
+   "num": "12",
+   "name": "Thomas Gunderson",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "3",
+   "time": "10:54",
+   "team": "opp",
+   "num": "8",
+   "name": "Lucas Van Mullen",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "3",
+   "time": "14:07",
+   "team": "opp",
+   "num": "22",
+   "name": "Jeremiah Campbell",
+   "minutes": 2,
+   "call": "Roughing"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "33",
+    "name": "Tucker Forrest",
+    "toi": "57:43",
+    "sa": 29,
+    "ga": 3,
+    "sv": 26,
+    "result": "L"
+   }
+  ],
+  "opp": [
+   {
+    "num": "33",
+    "name": "Ford Deloss",
+    "toi": "60:00",
+    "sa": 49,
+    "ga": 2,
+    "sv": 47,
+    "result": "W"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Justin Dantona",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Jackson Lages",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Cooper Reger",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "13",
+    "name": "Murphy Macleod",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Johann Verheem",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "15",
+    "name": "Tyler Gordon",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Max Sullivan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Albany Vaillant",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "William Linardakis",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "29",
+    "name": "Marshall Campbell",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "43",
+    "name": "Jack Nolan",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "2",
+    "name": "Aiden Dunphy",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "James Chase",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 4
+   },
+   {
+    "num": "4",
+    "name": "Colin Reid",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "5",
+    "name": "Kai Bonsukan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Tommy Marvin",
+    "pos": "D",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Seamus Murphy",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Lucas Van Mullen",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "9",
+    "name": "Nick Argento",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Matthew Baxter",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Carson Stickley",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Thomas Gunderson",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 4
+   },
+   {
+    "num": "13",
+    "name": "Nico Tashjian",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Matteo Marchese",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "17",
+    "name": "Enzo Fanelli",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Matthew Winkleblech",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Owen Newnam",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "21",
+    "name": "Angelo Coschignano",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Jeremiah Campbell",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "24",
+    "name": "Georg Clavin",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ]
+ }
+}

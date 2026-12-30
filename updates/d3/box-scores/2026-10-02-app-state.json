@@ -1,0 +1,560 @@
+{
+ "id": "2026-10-02-app-state",
+ "source": "GameSheet",
+ "status": "Final",
+ "venue": "Lancerlot sports complex",
+ "attendance": 0,
+ "vtHome": true,
+ "clock": "remaining",
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   1,
+   1,
+   4
+  ],
+  "opp": [
+   1,
+   0,
+   1
+  ]
+ },
+ "shots": {
+  "vt": [
+   11,
+   10,
+   10
+  ],
+  "opp": [
+   13,
+   14,
+   19
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   0,
+   0
+  ],
+  "opp": [
+   0,
+   0
+  ]
+ },
+ "pim": {
+  "vt": 6,
+  "opp": 8
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "13:26",
+   "team": "opp",
+   "num": "47",
+   "name": "Jason Beck",
+   "assists": [
+    {
+     "num": "4",
+     "name": "Leo Zechini"
+    },
+    {
+     "num": "63",
+     "name": "Mitchell Anderson"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "00:41",
+   "team": "vt",
+   "num": "25",
+   "name": "Joseph Piccolo",
+   "assists": [
+    {
+     "num": "18",
+     "name": "Colm Mulhall"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "16:20",
+   "team": "vt",
+   "num": "24",
+   "name": "Brandon Anderson",
+   "assists": [
+    {
+     "num": "14",
+     "name": "Grayson Winkler"
+    },
+    {
+     "num": "9",
+     "name": "Nicholas Frantz"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "08:32",
+   "team": "vt",
+   "num": "18",
+   "name": "Colm Mulhall",
+   "assists": [
+    {
+     "num": "22",
+     "name": "Ryan Degnan"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "07:56",
+   "team": "vt",
+   "num": "28",
+   "name": "Adam Turski",
+   "assists": [
+    {
+     "num": "6",
+     "name": "Sam Hosier"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "05:59",
+   "team": "opp",
+   "num": "12",
+   "name": "Chase Arnett",
+   "assists": [],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "04:14",
+   "team": "vt",
+   "num": "6",
+   "name": "Sam Hosier",
+   "assists": [
+    {
+     "num": "14",
+     "name": "Grayson Winkler"
+    },
+    {
+     "num": "2",
+     "name": "Caelan Rea"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "02:56",
+   "team": "vt",
+   "num": "16",
+   "name": "Thijs Bakker",
+   "assists": [
+    {
+     "num": "12",
+     "name": "Joel Vizard"
+    },
+    {
+     "num": "28",
+     "name": "Adam Turski"
+    }
+   ],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "00:00",
+   "team": "vt",
+   "num": "16",
+   "name": "Thijs Bakker",
+   "minutes": 2,
+   "call": "Holding The Stick"
+  },
+  {
+   "period": "2",
+   "time": "17:51",
+   "team": "opp",
+   "num": "21",
+   "name": "Davis Hamilton",
+   "minutes": 2,
+   "call": "Cross-Checking"
+  },
+  {
+   "period": "2",
+   "time": "09:24",
+   "team": "opp",
+   "num": "12",
+   "name": "Chase Arnett",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "2",
+   "time": "00:18",
+   "team": "opp",
+   "num": "3",
+   "name": "Cameron Maresco",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "3",
+   "time": "18:25",
+   "team": "vt",
+   "num": "16",
+   "name": "Thijs Bakker",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "3",
+   "time": "05:12",
+   "team": "opp",
+   "num": "4",
+   "name": "Leo Zechini",
+   "minutes": 2,
+   "call": "High-Sticking"
+  },
+  {
+   "period": "3",
+   "time": "01:12",
+   "team": "vt",
+   "num": "3",
+   "name": "Alexander Yellin",
+   "minutes": 2,
+   "call": "Tripping"
+  }
+ ],
+ "goalies": {
+  "opp": [
+   {
+    "num": "93",
+    "name": "Lucas Weyer",
+    "toi": "60:00",
+    "sa": 31,
+    "ga": 6,
+    "sv": 25,
+    "result": "L"
+   }
+  ],
+  "vt": [
+   {
+    "num": "32",
+    "name": "Matthew Kohlhepp",
+    "toi": "60:00",
+    "sa": 46,
+    "ga": 2,
+    "sv": 44,
+    "result": "W"
+   }
+  ]
+ },
+ "skaters": {
+  "opp": [
+   {
+    "num": "3",
+    "name": "Cameron Maresco",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "4",
+    "name": "Leo Zechini",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "6",
+    "name": "Patrick Lee",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "James McGlade",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Chase Arnett",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "17",
+    "name": "Tyson Walters",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "20",
+    "name": "Sam Hazelgrove",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Davis Hamilton",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "28",
+    "name": "Aidan Hoey",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "41",
+    "name": "Riley Chenoweth",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "43",
+    "name": "Ryan Bondgren",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "47",
+    "name": "Jason Beck",
+    "pos": "C",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "58",
+    "name": "Tony Guadagno",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "63",
+    "name": "Mitchell Anderson",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "64",
+    "name": "Odin Nelson",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "78",
+    "name": "Jackson Keleher",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "84",
+    "name": "Ian Glass",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "94",
+    "name": "Tyler Meaney",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ],
+  "vt": [
+   {
+    "num": "2",
+    "name": "Caelan Rea",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "Alexander Yellin",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "6",
+    "name": "Sam Hosier",
+    "pos": "D",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "9",
+    "name": "Nicholas Frantz",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Joel Vizard",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Victor Doucet",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Grayson Winkler",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Thijs Bakker",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 4
+   },
+   {
+    "num": "17",
+    "name": "Lester Benitez",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Colm Mulhall",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Ryan Degnan",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Brandon Anderson",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "Joseph Piccolo",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "28",
+    "name": "Adam Turski",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   }
+  ]
+ }
+}

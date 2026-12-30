@@ -1,0 +1,722 @@
+{
+ "id": "2026-10-30-liberty-d1",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "LaHaye Ice Center (VA)",
+ "attendance": 0,
+ "vtHome": false,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   0,
+   0,
+   1
+  ],
+  "opp": [
+   3,
+   3,
+   2
+  ]
+ },
+ "shots": {
+  "vt": [
+   7,
+   5,
+   10
+  ],
+  "opp": [
+   21,
+   22,
+   18
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   1,
+   5
+  ],
+  "opp": [
+   1,
+   4
+  ]
+ },
+ "pim": {
+  "vt": 12,
+  "opp": 27
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "6:15",
+   "team": "opp",
+   "num": "7",
+   "name": "Maguire Ratzlaff",
+   "assists": [
+    {
+     "num": "44",
+     "name": "Michael Fischer"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "12:59",
+   "team": "opp",
+   "num": "12",
+   "name": "Luke Munroe",
+   "assists": [
+    {
+     "num": "51",
+     "name": "David Utkin"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "16:21",
+   "team": "opp",
+   "num": "51",
+   "name": "David Utkin",
+   "assists": [
+    {
+     "num": "6",
+     "name": "Mason Smith"
+    },
+    {
+     "num": "37",
+     "name": "Austin Caley"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "1:25",
+   "team": "opp",
+   "num": "12",
+   "name": "Luke Munroe",
+   "assists": [
+    {
+     "num": "20",
+     "name": "Ryan Finch"
+    },
+    {
+     "num": "51",
+     "name": "David Utkin"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "11:02",
+   "team": "opp",
+   "num": "51",
+   "name": "David Utkin",
+   "assists": [
+    {
+     "num": "12",
+     "name": "Luke Munroe"
+    },
+    {
+     "num": "42",
+     "name": "Zachary Nicolas"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "2",
+   "time": "11:13",
+   "team": "opp",
+   "num": "14",
+   "name": "Stone Rolston",
+   "assists": [
+    {
+     "num": "42",
+     "name": "Zachary Nicolas"
+    },
+    {
+     "num": "25",
+     "name": "Nicholas Pomerleau"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "7:21",
+   "team": "opp",
+   "num": "13",
+   "name": "Kal Essenmacher",
+   "assists": [
+    {
+     "num": "7",
+     "name": "Maguire Ratzlaff"
+    },
+    {
+     "num": "25",
+     "name": "Nicholas Pomerleau"
+    }
+   ],
+   "tags": [
+    "SH"
+   ]
+  },
+  {
+   "period": "3",
+   "time": "8:01",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "assists": [
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    },
+    {
+     "num": "3",
+     "name": "Ethan Garlock"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "3",
+   "time": "10:31",
+   "team": "opp",
+   "num": "21",
+   "name": "Seth Wall",
+   "assists": [
+    {
+     "num": "25",
+     "name": "Nicholas Pomerleau"
+    },
+    {
+     "num": "2",
+     "name": "Michael Adamek"
+    }
+   ],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "00:13",
+   "team": "vt",
+   "num": "2",
+   "name": "Bryan Rice",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "1",
+   "time": "09:30",
+   "team": "opp",
+   "num": "23",
+   "name": "Joe Feamster",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "1",
+   "time": "17:37",
+   "team": "opp",
+   "num": "77",
+   "name": "Jentzen Kaebel",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "2",
+   "time": "10:50",
+   "team": "vt",
+   "num": "27",
+   "name": "Dhruv Thakare",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "2",
+   "time": "15:45",
+   "team": "opp",
+   "num": "2",
+   "name": "Michael Adamek",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "2",
+   "time": "18:45",
+   "team": "vt",
+   "num": "8",
+   "name": "Cooper Reger",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "2",
+   "time": "18:45",
+   "team": "opp",
+   "num": "2",
+   "name": "Michael Adamek",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "3",
+   "time": "03:13",
+   "team": "vt",
+   "num": "8",
+   "name": "Cooper Reger",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "05:10",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "05:10",
+   "team": "opp",
+   "num": "6",
+   "name": "Mason Smith",
+   "minutes": 15,
+   "call": "Fighting-Major- w/Disqualification DQ"
+  },
+  {
+   "period": "3",
+   "time": "05:10",
+   "team": "opp",
+   "num": "6",
+   "name": "Mason Smith",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "3",
+   "time": "12:03",
+   "team": "vt",
+   "num": "42",
+   "name": "Ewan Andrew",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "3",
+   "time": "13:04",
+   "team": "opp",
+   "num": "27",
+   "name": "Bronson Hunt",
+   "minutes": 2,
+   "call": "Bench Minor-Too Many Men"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "33",
+    "name": "Tucker Forrest",
+    "toi": "40:00",
+    "sa": 43,
+    "ga": 6,
+    "sv": 37,
+    "result": "L"
+   },
+   {
+    "num": "31",
+    "name": "Wyatt Cleveland",
+    "toi": "20:00",
+    "sa": 18,
+    "ga": 2,
+    "sv": 16,
+    "result": ""
+   }
+  ],
+  "opp": [
+   {
+    "num": "37",
+    "name": "Austin Caley",
+    "toi": "40:00",
+    "sa": 12,
+    "ga": 0,
+    "sv": 12,
+    "result": "W"
+   },
+   {
+    "num": "72",
+    "name": "CJ Sehlke",
+    "toi": "20:00",
+    "sa": 10,
+    "ga": 1,
+    "sv": 9,
+    "result": ""
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "4",
+    "name": "Jack Nolan",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Justin Dantona",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Jackson Lages",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Cooper Reger",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 4
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Tyler Gordon",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Max Sullivan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Albany Vaillant",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "William Linardakis",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "29",
+    "name": "Marshall Campbell",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "40",
+    "name": "Jackson Devivo",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   }
+  ],
+  "opp": [
+   {
+    "num": "2",
+    "name": "Michael Adamek",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 4
+   },
+   {
+    "num": "6",
+    "name": "Mason Smith",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 17
+   },
+   {
+    "num": "7",
+    "name": "Maguire Ratzlaff",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Tucker Shields",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Luke Munroe",
+    "pos": "F",
+    "g": 2,
+    "a": 1,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Kal Essenmacher",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Stone Rolston",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "20",
+    "name": "Ryan Finch",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Seth Wall",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Sam Feamster",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "23",
+    "name": "Joe Feamster",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "25",
+    "name": "Nicholas Pomerleau",
+    "pos": "D",
+    "g": 0,
+    "a": 3,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Bronson Hunt",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "42",
+    "name": "Zachary Nicolas",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "44",
+    "name": "Michael Fischer",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "51",
+    "name": "David Utkin",
+    "pos": "F",
+    "g": 2,
+    "a": 2,
+    "pts": 4,
+    "pim": 0
+   },
+   {
+    "num": "74",
+    "name": "Luke Anderson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "77",
+    "name": "Jentzen Kaebel",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "88",
+    "name": "Bradley Barker",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ]
+ }
+}

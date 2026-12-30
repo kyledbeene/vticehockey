@@ -1,0 +1,606 @@
+{
+ "id": "2026-11-06-fall-classic",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "The St. James",
+ "attendance": 0,
+ "vtHome": true,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   2,
+   2,
+   1
+  ],
+  "opp": [
+   0,
+   1,
+   2
+  ]
+ },
+ "shots": {
+  "vt": [
+   23,
+   22,
+   7
+  ],
+  "opp": [
+   6,
+   6,
+   8
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   0,
+   1
+  ],
+  "opp": [
+   0,
+   4
+  ]
+ },
+ "pim": {
+  "vt": 8,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "9:49",
+   "team": "vt",
+   "num": "27",
+   "name": "Dhruv Thakare",
+   "assists": [
+    {
+     "num": "3",
+     "name": "Ethan Garlock"
+    },
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "10:15",
+   "team": "vt",
+   "num": "15",
+   "name": "Tyler Gordon",
+   "assists": [
+    {
+     "num": "21",
+     "name": "Gavin Nau"
+    },
+    {
+     "num": "8",
+     "name": "Cooper Reger"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "0:40",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "assists": [
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    },
+    {
+     "num": "2",
+     "name": "Bryan Rice"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "7:57",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "assists": [
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    },
+    {
+     "num": "3",
+     "name": "Ethan Garlock"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "18:20",
+   "team": "opp",
+   "num": "43",
+   "name": "Charlie Maratea",
+   "assists": [
+    {
+     "num": "24",
+     "name": "Robert Romarino"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "9:37",
+   "team": "opp",
+   "num": "86",
+   "name": "Dylan Kouba",
+   "assists": [
+    {
+     "num": "9",
+     "name": "Chase Ebersole"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "13:50",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "assists": [
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    }
+   ],
+   "tags": [
+    "SH"
+   ]
+  },
+  {
+   "period": "3",
+   "time": "18:33",
+   "team": "opp",
+   "num": "74",
+   "name": "Michael Brazill",
+   "assists": [
+    {
+     "num": "18",
+     "name": "Chris Marshall"
+    },
+    {
+     "num": "86",
+     "name": "Dylan Kouba"
+    }
+   ],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "2",
+   "time": "01:08",
+   "team": "vt",
+   "num": "27",
+   "name": "Dhruv Thakare",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "11:29",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "minutes": 2,
+   "call": "Elbowing"
+  },
+  {
+   "period": "3",
+   "time": "07:34",
+   "team": "vt",
+   "num": "2",
+   "name": "Bryan Rice",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "3",
+   "time": "10:57",
+   "team": "opp",
+   "num": "2",
+   "name": "Carlos Rowland",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "3",
+   "time": "13:22",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "minutes": 2,
+   "call": "Slashing"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "33",
+    "name": "Tucker Forrest",
+    "toi": "60:00",
+    "sa": 20,
+    "ga": 3,
+    "sv": 17,
+    "result": "W"
+   }
+  ],
+  "opp": [
+   {
+    "num": "72",
+    "name": "Troy Stefano",
+    "toi": "60:00",
+    "sa": 52,
+    "ga": 5,
+    "sv": 47,
+    "result": "L"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 1,
+    "a": 2,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "4",
+    "name": "Jack Nolan",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Justin Dantona",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Jackson Lages",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Cooper Reger",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Tyler Gordon",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Casey Reagan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Hunter Day",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Max Sullivan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Albany Vaillant",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 4
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "40",
+    "name": "Jackson Devivo",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 2,
+    "a": 2,
+    "pts": 4,
+    "pim": 0
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "2",
+    "name": "Carlos Rowland",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "4",
+    "name": "Lj Burke",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "5",
+    "name": "Anderson Kilbourne",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "9",
+    "name": "Chase Ebersole",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Nicholas Aversa",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Jaxon Shanahan",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Chris Marshall",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "20",
+    "name": "Patrick Doherty",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Samuel Resto",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Ryan Manz",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Robert Romarino",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Jack Moore",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "43",
+    "name": "Charlie Maratea",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "44",
+    "name": "Peter Boarman",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "53",
+    "name": "Aidan Linso",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "74",
+    "name": "Michael Brazill",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "86",
+    "name": "Dylan Kouba",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "90",
+    "name": "Robert Grace",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "97",
+    "name": "Michael Valenta",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ]
+ }
+}

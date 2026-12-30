@@ -1,0 +1,603 @@
+{
+ "id": "2026-10-10-wake-forest",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "Winston-Salem Fairgrounds Annex",
+ "attendance": 100,
+ "vtHome": false,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   2,
+   0,
+   3
+  ],
+  "opp": [
+   0,
+   1,
+   2
+  ]
+ },
+ "shots": {
+  "vt": [
+   12,
+   7,
+   15
+  ],
+  "opp": [
+   7,
+   7,
+   12
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   3,
+   5
+  ],
+  "opp": [
+   1,
+   5
+  ]
+ },
+ "pim": {
+  "vt": 10,
+  "opp": 10
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "14:16",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "assists": [
+    {
+     "num": "21",
+     "name": "Gavin Nau"
+    },
+    {
+     "num": "40",
+     "name": "Jackson Devivo"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "1",
+   "time": "15:35",
+   "team": "vt",
+   "num": "2",
+   "name": "Bryan Rice",
+   "assists": [
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "2",
+   "time": "1:48",
+   "team": "opp",
+   "num": "8",
+   "name": "Ross McKee",
+   "assists": [
+    {
+     "num": "25",
+     "name": "Jagger Lucas"
+    },
+    {
+     "num": "21",
+     "name": "Danny Mitchell"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "6:32",
+   "team": "opp",
+   "num": "2",
+   "name": "Kellan Danaher",
+   "assists": [
+    {
+     "num": "25",
+     "name": "Jagger Lucas"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "3",
+   "time": "9:25",
+   "team": "vt",
+   "num": "27",
+   "name": "Dhruv Thakare",
+   "assists": [
+    {
+     "num": "40",
+     "name": "Jackson Devivo"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "3",
+   "time": "9:46",
+   "team": "vt",
+   "num": "10",
+   "name": "Zack Stewart",
+   "assists": [
+    {
+     "num": "6",
+     "name": "Justin Dantona"
+    },
+    {
+     "num": "15",
+     "name": "Tyler Gordon"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "16:22",
+   "team": "vt",
+   "num": "42",
+   "name": "Ewan Andrew",
+   "assists": [],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "17:50",
+   "team": "opp",
+   "num": "20",
+   "name": "Evan Handler",
+   "assists": [],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "14:10",
+   "team": "opp",
+   "num": "28",
+   "name": "Luke Campanella",
+   "minutes": 2,
+   "call": "High Sticking"
+  },
+  {
+   "period": "1",
+   "time": "14:49",
+   "team": "opp",
+   "num": "17",
+   "name": "Tucker Camera",
+   "minutes": 2,
+   "call": "Holding"
+  },
+  {
+   "period": "1",
+   "time": "19:10",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "06:51",
+   "team": "opp",
+   "num": "13",
+   "name": "Eddie Kane",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "2",
+   "time": "09:16",
+   "team": "vt",
+   "num": "27",
+   "name": "Dhruv Thakare",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "2",
+   "time": "15:43",
+   "team": "vt",
+   "num": "40",
+   "name": "Jackson Devivo",
+   "minutes": 2,
+   "call": "High Sticking"
+  },
+  {
+   "period": "3",
+   "time": "03:38",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "minutes": 2,
+   "call": "High Sticking"
+  },
+  {
+   "period": "3",
+   "time": "03:38",
+   "team": "opp",
+   "num": "28",
+   "name": "Luke Campanella",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "3",
+   "time": "04:18",
+   "team": "vt",
+   "num": "22",
+   "name": "Max Sullivan",
+   "minutes": 2,
+   "call": "Elbowing"
+  },
+  {
+   "period": "3",
+   "time": "07:21",
+   "team": "opp",
+   "num": "24",
+   "name": "Carson Daggs",
+   "minutes": 2,
+   "call": "Tripping"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "31",
+    "name": "Wyatt Cleveland",
+    "toi": "60:00",
+    "sa": 26,
+    "ga": 3,
+    "sv": 23,
+    "result": "W"
+   }
+  ],
+  "opp": [
+   {
+    "num": "51",
+    "name": "Jacob Dangel",
+    "toi": "57:19",
+    "sa": 34,
+    "ga": 5,
+    "sv": 29,
+    "result": "L"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Justin Dantona",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Jackson Lages",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "9",
+    "name": "Sean Mohr",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Tyler Gordon",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Jacob Wachtel",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Casey Reagan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Max Sullivan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 4
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "40",
+    "name": "Jackson Devivo",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "2",
+    "name": "Kellan Danaher",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "5",
+    "name": "Griffin Faherty",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Ross McKee",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Jake McCuskey",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Ryan Magaletta",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Leo Byrne",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Eddie Kane",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "15",
+    "name": "Brandon Richardson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "17",
+    "name": "Tucker Camera",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "20",
+    "name": "Evan Handler",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Danny Mitchell",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Seth Dorfman",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Carson Daggs",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "25",
+    "name": "Jagger Lucas",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Brennan Carlin",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "28",
+    "name": "Luke Campanella",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 4
+   },
+   {
+    "num": "29",
+    "name": "Nic Azzarello",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ]
+ }
+}

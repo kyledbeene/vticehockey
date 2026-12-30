@@ -1,0 +1,714 @@
+{
+ "id": "2026-10-24-hpu",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "Greensboro Ice House",
+ "attendance": 0,
+ "vtHome": false,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   1,
+   1,
+   6
+  ],
+  "opp": [
+   2,
+   0,
+   2
+  ]
+ },
+ "shots": {
+  "vt": [
+   13,
+   10,
+   22
+  ],
+  "opp": [
+   11,
+   9,
+   15
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   0,
+   0
+  ],
+  "opp": [
+   0,
+   0
+  ]
+ },
+ "pim": {
+  "vt": 29,
+  "opp": 22
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "12:26",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "assists": [
+    {
+     "num": "3",
+     "name": "Ethan Garlock"
+    },
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "13:10",
+   "team": "opp",
+   "num": "19",
+   "name": "Lakin Glessner",
+   "assists": [
+    {
+     "num": "23",
+     "name": "Graedon Fair"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "18:52",
+   "team": "opp",
+   "num": "19",
+   "name": "Lakin Glessner",
+   "assists": [
+    {
+     "num": "65",
+     "name": "Ryan Beanland"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "1:08",
+   "team": "vt",
+   "num": "22",
+   "name": "Max Sullivan",
+   "assists": [
+    {
+     "num": "21",
+     "name": "Gavin Nau"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "1:27",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "assists": [
+    {
+     "num": "3",
+     "name": "Ethan Garlock"
+    },
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "2:53",
+   "team": "opp",
+   "num": "98",
+   "name": "Jack Slayton",
+   "assists": [],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "7:29",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "assists": [
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "12:22",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "assists": [
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    },
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "13:26",
+   "team": "vt",
+   "num": "21",
+   "name": "Gavin Nau",
+   "assists": [
+    {
+     "num": "40",
+     "name": "Jackson Devivo"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "14:00",
+   "team": "vt",
+   "num": "15",
+   "name": "Tyler Gordon",
+   "assists": [
+    {
+     "num": "42",
+     "name": "Ewan Andrew"
+    },
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "14:20",
+   "team": "opp",
+   "num": "65",
+   "name": "Ryan Beanland",
+   "assists": [
+    {
+     "num": "19",
+     "name": "Lakin Glessner"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "16:35",
+   "team": "vt",
+   "num": "6",
+   "name": "Justin Dantona",
+   "assists": [
+    {
+     "num": "40",
+     "name": "Jackson Devivo"
+    }
+   ],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "13:56",
+   "team": "vt",
+   "num": "2",
+   "name": "Bryan Rice",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "1",
+   "time": "17:39",
+   "team": "opp",
+   "num": "98",
+   "name": "Jack Slayton",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "1",
+   "time": "19:38",
+   "team": "vt",
+   "num": "24",
+   "name": "Albany Vaillant",
+   "minutes": 15,
+   "call": "Major-Spearing w/Game Misconduct"
+  },
+  {
+   "period": "2",
+   "time": "04:11",
+   "team": "opp",
+   "num": "3",
+   "name": "Finley Patrick",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "06:08",
+   "team": "opp",
+   "num": "19",
+   "name": "Lakin Glessner",
+   "minutes": 2,
+   "call": "High Sticking"
+  },
+  {
+   "period": "2",
+   "time": "10:04",
+   "team": "vt",
+   "num": "8",
+   "name": "Cooper Reger",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "10:04",
+   "team": "opp",
+   "num": "3",
+   "name": "Finley Patrick",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "2",
+   "time": "10:04",
+   "team": "opp",
+   "num": "7",
+   "name": "Anthony Sasso",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "20:00",
+   "team": "opp",
+   "num": "98",
+   "name": "Jack Slayton",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "13:26",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "minutes": 10,
+   "call": "Continuing or Attempting to Continue a Fight - MISCONDUCT"
+  },
+  {
+   "period": "3",
+   "time": "13:26",
+   "team": "opp",
+   "num": "91",
+   "name": "Landon Albano",
+   "minutes": 10,
+   "call": "Continuing or Attempting to Continue a Fight - MISCONDUCT"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "31",
+    "name": "Wyatt Cleveland",
+    "toi": "60:00",
+    "sa": 35,
+    "ga": 4,
+    "sv": 31,
+    "result": "W"
+   }
+  ],
+  "opp": [
+   {
+    "num": "30",
+    "name": "Matt Carter",
+    "toi": "54:00",
+    "sa": 39,
+    "ga": 7,
+    "sv": 32,
+    "result": "L"
+   },
+   {
+    "num": "35",
+    "name": "Vincenzo Distasio",
+    "toi": "06:00",
+    "sa": 6,
+    "ga": 1,
+    "sv": 5,
+    "result": ""
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 2,
+    "a": 2,
+    "pts": 4,
+    "pim": 0
+   },
+   {
+    "num": "6",
+    "name": "Justin Dantona",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Jackson Lages",
+    "pos": "D",
+    "g": 0,
+    "a": 3,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Cooper Reger",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 2,
+    "a": 1,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Murphy Macleod",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Tyler Gordon",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Hunter Day",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Max Sullivan",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Albany Vaillant",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 15
+   },
+   {
+    "num": "25",
+    "name": "William Linardakis",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 10
+   },
+   {
+    "num": "29",
+    "name": "Marshall Campbell",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "40",
+    "name": "Jackson Devivo",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "3",
+    "name": "Finley Patrick",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 4
+   },
+   {
+    "num": "6",
+    "name": "Jonny English",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Anthony Sasso",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "10",
+    "name": "Peter Cross",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Josh Mann",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Liam Donahue",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Lakin Glessner",
+    "pos": "F",
+    "g": 2,
+    "a": 1,
+    "pts": 3,
+    "pim": 2
+   },
+   {
+    "num": "23",
+    "name": "Graedon Fair",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Gavin Carey",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "41",
+    "name": "Josh Weig",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "44",
+    "name": "Jack Hutchins",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "51",
+    "name": "Mason Glover",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "59",
+    "name": "Joe DiMartino",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "61",
+    "name": "Cam Anderson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "65",
+    "name": "Ryan Beanland",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "73",
+    "name": "Joey Riggio",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "91",
+    "name": "Landon Albano",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 10
+   },
+   {
+    "num": "92",
+    "name": "Colin Carey",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "98",
+    "name": "Jack Slayton",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 4
+   }
+  ]
+ }
+}

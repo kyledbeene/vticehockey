@@ -1,0 +1,601 @@
+{
+ "id": "2026-10-24-high-point",
+ "source": "GameSheet",
+ "status": "Final",
+ "venue": "Greensboro Ice House",
+ "attendance": 0,
+ "vtHome": false,
+ "clock": "remaining",
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   1,
+   2,
+   1
+  ],
+  "opp": [
+   0,
+   1,
+   1
+  ]
+ },
+ "shots": {
+  "vt": [
+   8,
+   4,
+   12
+  ],
+  "opp": [
+   9,
+   13,
+   12
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   0,
+   5
+  ],
+  "opp": [
+   0,
+   4
+  ]
+ },
+ "pim": {
+  "vt": 18,
+  "opp": 10
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "05:54",
+   "team": "vt",
+   "num": "4",
+   "name": "Brody Nyitrai",
+   "assists": [
+    {
+     "num": "7",
+     "name": "Taizo Cesari"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "08:59",
+   "team": "vt",
+   "num": "17",
+   "name": "Lester Benitez",
+   "assists": [
+    {
+     "num": "22",
+     "name": "Ryan Degnan"
+    },
+    {
+     "num": "9",
+     "name": "Nicholas Frantz"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "06:00",
+   "team": "vt",
+   "num": "4",
+   "name": "Brody Nyitrai",
+   "assists": [
+    {
+     "num": "7",
+     "name": "Taizo Cesari"
+    },
+    {
+     "num": "11",
+     "name": "Austin Hryn"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "02:46",
+   "team": "opp",
+   "num": "95",
+   "name": "Christopher Sweeney",
+   "assists": [
+    {
+     "num": "22",
+     "name": "Parker O'Toole"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "07:09",
+   "team": "opp",
+   "num": "53",
+   "name": "Mason Sternhell",
+   "assists": [
+    {
+     "num": "95",
+     "name": "Christopher Sweeney"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "00:46",
+   "team": "vt",
+   "num": "4",
+   "name": "Brody Nyitrai",
+   "assists": [
+    {
+     "num": "11",
+     "name": "Austin Hryn"
+    }
+   ],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "05:54",
+   "team": "vt",
+   "num": "22",
+   "name": "Ryan Degnan",
+   "minutes": 2,
+   "call": "Cross-Checking"
+  },
+  {
+   "period": "1",
+   "time": "01:19",
+   "team": "opp",
+   "num": "43",
+   "name": "Gavin Spain",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "2",
+   "time": "16:30",
+   "team": "vt",
+   "num": "9",
+   "name": "Nicholas Frantz",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "2",
+   "time": "04:56",
+   "team": "opp",
+   "num": "53",
+   "name": "Mason Sternhell",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "02:33",
+   "team": "vt",
+   "num": "23",
+   "name": "Christopher Kube",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "17:33",
+   "team": "vt",
+   "num": "4",
+   "name": "Brody Nyitrai",
+   "minutes": 10,
+   "call": "Unsportsmanlike Conduct - Player"
+  },
+  {
+   "period": "3",
+   "time": "17:33",
+   "team": "opp",
+   "num": "27",
+   "name": "Nicholas Pierce",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "13:30",
+   "team": "vt",
+   "num": "14",
+   "name": "Grayson Winkler",
+   "minutes": 2,
+   "call": "Cross-Checking"
+  },
+  {
+   "period": "3",
+   "time": "10:42",
+   "team": "opp",
+   "num": "43",
+   "name": "Gavin Spain",
+   "minutes": 2,
+   "call": "Boarding"
+  },
+  {
+   "period": "3",
+   "time": "04:07",
+   "team": "opp",
+   "num": "8",
+   "name": "Mason Hice",
+   "minutes": 2,
+   "call": "Interference"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "31",
+    "name": "Liam Conry",
+    "toi": "60:00",
+    "sa": 34,
+    "ga": 2,
+    "sv": 32,
+    "result": "W"
+   }
+  ],
+  "opp": [
+   {
+    "num": "32",
+    "name": "Logan Cordle",
+    "toi": "60:00",
+    "sa": 24,
+    "ga": 4,
+    "sv": 20,
+    "result": "L"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Caelan Rea",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "Alexander Yellin",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "4",
+    "name": "Brody Nyitrai",
+    "pos": "F",
+    "g": 3,
+    "a": 0,
+    "pts": 3,
+    "pim": 10
+   },
+   {
+    "num": "7",
+    "name": "Taizo Cesari",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "9",
+    "name": "Nicholas Frantz",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "10",
+    "name": "Mason Skarka",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Austin Hryn",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "12",
+    "name": "Joel Vizard",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Victor Doucet",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "14",
+    "name": "Grayson Winkler",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "16",
+    "name": "Thijs Bakker",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "17",
+    "name": "Lester Benitez",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Jackson Benward",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Ryan Degnan",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "23",
+    "name": "Christopher Kube",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "24",
+    "name": "Brandon Anderson",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "Joseph Piccolo",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Tyler Ng",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "8",
+    "name": "Mason Hice",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "9",
+    "name": "Matt Smith",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Parker O'Toole",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "Joey Malvone",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Eddie Koza",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Nicholas Pierce",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "42",
+    "name": "Aidan Kelley",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "43",
+    "name": "Gavin Spain",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 4
+   },
+   {
+    "num": "53",
+    "name": "Mason Sternhell",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "55",
+    "name": "Derek Overmyer",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "71",
+    "name": "Colin Donovan",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "74",
+    "name": "Grady Murphy",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "81",
+    "name": "Clifton Partrick",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "82",
+    "name": "Evan Jones",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "85",
+    "name": "Bjorn Geerts",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "87",
+    "name": "Ethan Burkindine",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "88",
+    "name": "Dom Schutte",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "95",
+    "name": "Christopher Sweeney",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "97",
+    "name": "Spencer Sternhell",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ]
+ }
+}

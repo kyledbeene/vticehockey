@@ -1,0 +1,753 @@
+{
+ "id": "2026-11-07-fall-classic",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "The St. James",
+ "attendance": 0,
+ "vtHome": false,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   2,
+   0,
+   2
+  ],
+  "opp": [
+   3,
+   3,
+   0
+  ]
+ },
+ "shots": {
+  "vt": [
+   14,
+   9,
+   23
+  ],
+  "opp": [
+   12,
+   12,
+   7
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   2,
+   8
+  ],
+  "opp": [
+   1,
+   5
+  ]
+ },
+ "pim": {
+  "vt": 40,
+  "opp": 46
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "5:07",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "assists": [
+    {
+     "num": "41",
+     "name": "Kam Khazai"
+    },
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "5:44",
+   "team": "opp",
+   "num": "18",
+   "name": "Patrick Olenski",
+   "assists": [
+    {
+     "num": "8",
+     "name": "Anthony Greco"
+    },
+    {
+     "num": "14",
+     "name": "Brian Kramer"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "7:21",
+   "team": "vt",
+   "num": "7",
+   "name": "Jackson Lages",
+   "assists": [],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "1",
+   "time": "10:44",
+   "team": "opp",
+   "num": "16",
+   "name": "William White",
+   "assists": [
+    {
+     "num": "25",
+     "name": "Andrew Plank"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "17:29",
+   "team": "opp",
+   "num": "7",
+   "name": "Justin Fox",
+   "assists": [
+    {
+     "num": "15",
+     "name": "Joseph Legato"
+    },
+    {
+     "num": "28",
+     "name": "Christopher Sager"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "4:07",
+   "team": "opp",
+   "num": "5",
+   "name": "Finn Boyd",
+   "assists": [
+    {
+     "num": "8",
+     "name": "Anthony Greco"
+    },
+    {
+     "num": "4",
+     "name": "Joey Engelman"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  },
+  {
+   "period": "2",
+   "time": "15:35",
+   "team": "opp",
+   "num": "2",
+   "name": "Ryan Warner",
+   "assists": [
+    {
+     "num": "12",
+     "name": "Braden Cras"
+    },
+    {
+     "num": "27",
+     "name": "Matthew Bellopede"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "19:16",
+   "team": "opp",
+   "num": "8",
+   "name": "Anthony Greco",
+   "assists": [
+    {
+     "num": "14",
+     "name": "Brian Kramer"
+    },
+    {
+     "num": "18",
+     "name": "Patrick Olenski"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "6:21",
+   "team": "vt",
+   "num": "29",
+   "name": "Marshall Campbell",
+   "assists": [
+    {
+     "num": "10",
+     "name": "Zack Stewart"
+    },
+    {
+     "num": "40",
+     "name": "Jackson Devivo"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "15:28",
+   "team": "vt",
+   "num": "2",
+   "name": "Bryan Rice",
+   "assists": [
+    {
+     "num": "3",
+     "name": "Ethan Garlock"
+    },
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    }
+   ],
+   "tags": [
+    "PP"
+   ]
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "06:36",
+   "team": "opp",
+   "num": "24",
+   "name": "Lleyton DeMasters",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "1",
+   "time": "11:26",
+   "team": "opp",
+   "num": "15",
+   "name": "Joseph Legato",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "1",
+   "time": "13:04",
+   "team": "opp",
+   "num": "22",
+   "name": "Evan Winlof",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "1",
+   "time": "18:07",
+   "team": "vt",
+   "num": "8",
+   "name": "Cooper Reger",
+   "minutes": 2,
+   "call": "Holding"
+  },
+  {
+   "period": "2",
+   "time": "03:53",
+   "team": "vt",
+   "num": "10",
+   "name": "Zack Stewart",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "2",
+   "time": "17:02",
+   "team": "vt",
+   "num": "41",
+   "name": "Kam Khazai",
+   "minutes": 2,
+   "call": "Boarding"
+  },
+  {
+   "period": "3",
+   "time": "00:11",
+   "team": "opp",
+   "num": "2",
+   "name": "Ryan Warner",
+   "minutes": 2,
+   "call": "Boarding"
+  },
+  {
+   "period": "3",
+   "time": "07:13",
+   "team": "vt",
+   "num": "",
+   "name": "Bench",
+   "minutes": 2,
+   "call": "Bench Minor-Too Many Men"
+  },
+  {
+   "period": "3",
+   "time": "13:58",
+   "team": "opp",
+   "num": "25",
+   "name": "Andrew Plank",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "3",
+   "time": "14:36",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "minutes": 2,
+   "call": "Instigating"
+  },
+  {
+   "period": "3",
+   "time": "14:36",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "minutes": 15,
+   "call": "Fighting-Major- w/Disqualification DQ"
+  },
+  {
+   "period": "3",
+   "time": "14:36",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "minutes": 15,
+   "call": "Fighting-Major- w/Disqualification DQ"
+  },
+  {
+   "period": "3",
+   "time": "14:36",
+   "team": "opp",
+   "num": "5",
+   "name": "Finn Boyd",
+   "minutes": 15,
+   "call": "Fighting-Major- w/Disqualification DQ"
+  },
+  {
+   "period": "3",
+   "time": "14:36",
+   "team": "opp",
+   "num": "2",
+   "name": "Ryan Warner",
+   "minutes": 15,
+   "call": "Major-Slew Footing w/Game Misconduct"
+  },
+  {
+   "period": "3",
+   "time": "14:56",
+   "team": "opp",
+   "num": "11",
+   "name": "Collin Beaman",
+   "minutes": 2,
+   "call": "Interference"
+  },
+  {
+   "period": "3",
+   "time": "15:28",
+   "team": "opp",
+   "num": "13",
+   "name": "Jacob Ehrlich",
+   "minutes": 2,
+   "call": "Tripping"
+  },
+  {
+   "period": "3",
+   "time": "16:56",
+   "team": "opp",
+   "num": "14",
+   "name": "Brian Kramer",
+   "minutes": 2,
+   "call": "Interference"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "31",
+    "name": "Wyatt Cleveland",
+    "toi": "60:00",
+    "sa": 31,
+    "ga": 6,
+    "sv": 25,
+    "result": "L"
+   }
+  ],
+  "opp": [
+   {
+    "num": "33",
+    "name": "Aaron Donovan",
+    "toi": "60:00",
+    "sa": 46,
+    "ga": 4,
+    "sv": 42,
+    "result": "W"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "4",
+    "name": "Jack Nolan",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "7",
+    "name": "Jackson Lages",
+    "pos": "D",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Cooper Reger",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Murphy Macleod",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Tyler Gordon",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Casey Reagan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Hunter Day",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Albany Vaillant",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 32
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "29",
+    "name": "Marshall Campbell",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "40",
+    "name": "Jackson Devivo",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "2",
+    "name": "Ryan Warner",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 17
+   },
+   {
+    "num": "4",
+    "name": "Joey Engelman",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "5",
+    "name": "Finn Boyd",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 15
+   },
+   {
+    "num": "7",
+    "name": "Justin Fox",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "8",
+    "name": "Anthony Greco",
+    "pos": "F",
+    "g": 1,
+    "a": 2,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Collin Beaman",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "12",
+    "name": "Braden Cras",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Jacob Ehrlich",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "14",
+    "name": "Brian Kramer",
+    "pos": "F",
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 2
+   },
+   {
+    "num": "15",
+    "name": "Joseph Legato",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "16",
+    "name": "William White",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "18",
+    "name": "Patrick Olenski",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Owen McManus",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Evan Winlof",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "24",
+    "name": "Lleyton DeMasters",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "25",
+    "name": "Andrew Plank",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "27",
+    "name": "Matthew Bellopede",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "28",
+    "name": "Christopher Sager",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "29",
+    "name": "Daniel Downey",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ]
+ }
+}

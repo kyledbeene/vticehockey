@@ -1,0 +1,660 @@
+{
+ "id": "2026-09-20-weber-state",
+ "source": "ACHA",
+ "status": "Final",
+ "venue": "USA Rink (NY)",
+ "attendance": 0,
+ "vtHome": true,
+ "periods": [
+  "1",
+  "2",
+  "3"
+ ],
+ "score": {
+  "vt": [
+   0,
+   3,
+   1
+  ],
+  "opp": [
+   2,
+   2,
+   2
+  ]
+ },
+ "shots": {
+  "vt": [
+   19,
+   9,
+   13
+  ],
+  "opp": [
+   11,
+   11,
+   8
+  ]
+ },
+ "powerPlay": {
+  "vt": [
+   0,
+   0
+  ],
+  "opp": [
+   0,
+   0
+  ]
+ },
+ "pim": {
+  "vt": 8,
+  "opp": 10
+ },
+ "goals": [
+  {
+   "period": "1",
+   "time": "13:38",
+   "team": "opp",
+   "num": "16",
+   "name": "Makar Klochkov",
+   "assists": [
+    {
+     "num": "6",
+     "name": "Jake Meure"
+    },
+    {
+     "num": "66",
+     "name": "Caden Hunter"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "1",
+   "time": "14:53",
+   "team": "opp",
+   "num": "16",
+   "name": "Makar Klochkov",
+   "assists": [
+    {
+     "num": "4",
+     "name": "Luke Artukovich"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "4:25",
+   "team": "vt",
+   "num": "2",
+   "name": "Bryan Rice",
+   "assists": [],
+   "tags": [
+    "PS"
+   ]
+  },
+  {
+   "period": "2",
+   "time": "6:49",
+   "team": "opp",
+   "num": "6",
+   "name": "Jake Meure",
+   "assists": [
+    {
+     "num": "66",
+     "name": "Caden Hunter"
+    },
+    {
+     "num": "16",
+     "name": "Makar Klochkov"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "12:01",
+   "team": "vt",
+   "num": "10",
+   "name": "Zack Stewart",
+   "assists": [
+    {
+     "num": "15",
+     "name": "Tyler Gordon"
+    },
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "18:07",
+   "team": "opp",
+   "num": "6",
+   "name": "Jake Meure",
+   "assists": [
+    {
+     "num": "20",
+     "name": "Quinton McElligott"
+    },
+    {
+     "num": "2",
+     "name": "Tucker Forbes"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "2",
+   "time": "18:21",
+   "team": "vt",
+   "num": "15",
+   "name": "Tyler Gordon",
+   "assists": [
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "1:45",
+   "team": "opp",
+   "num": "24",
+   "name": "Peyton Inks",
+   "assists": [
+    {
+     "num": "19",
+     "name": "Griffin Anderson"
+    },
+    {
+     "num": "10",
+     "name": "Cory Mater"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "7:00",
+   "team": "vt",
+   "num": "26",
+   "name": "Chase Olszewski",
+   "assists": [
+    {
+     "num": "7",
+     "name": "Jackson Lages"
+    },
+    {
+     "num": "11",
+     "name": "Michael Mccabe"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "period": "3",
+   "time": "19:59",
+   "team": "opp",
+   "num": "16",
+   "name": "Makar Klochkov",
+   "assists": [
+    {
+     "num": "66",
+     "name": "Caden Hunter"
+    }
+   ],
+   "tags": []
+  }
+ ],
+ "penalties": [
+  {
+   "period": "1",
+   "time": "06:57",
+   "team": "vt",
+   "num": "6",
+   "name": "Justin Dantona",
+   "minutes": 2,
+   "call": "Hooking"
+  },
+  {
+   "period": "1",
+   "time": "19:02",
+   "team": "opp",
+   "num": "24",
+   "name": "Peyton Inks",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "2",
+   "time": "03:25",
+   "team": "opp",
+   "num": "2",
+   "name": "Tucker Forbes",
+   "minutes": 2,
+   "call": "Slashing"
+  },
+  {
+   "period": "2",
+   "time": "15:13",
+   "team": "vt",
+   "num": "40",
+   "name": "Jackson Devivo",
+   "minutes": 2,
+   "call": "Boarding"
+  },
+  {
+   "period": "3",
+   "time": "01:57",
+   "team": "opp",
+   "num": "24",
+   "name": "Peyton Inks",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "06:43",
+   "team": "opp",
+   "num": "4",
+   "name": "Luke Artukovich",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "06:43",
+   "team": "vt",
+   "num": "3",
+   "name": "Ethan Garlock",
+   "minutes": 2,
+   "call": "Roughing"
+  },
+  {
+   "period": "3",
+   "time": "15:42",
+   "team": "opp",
+   "num": "4",
+   "name": "Luke Artukovich",
+   "minutes": 2,
+   "call": "Cross Checking"
+  },
+  {
+   "period": "3",
+   "time": "19:04",
+   "team": "vt",
+   "num": "11",
+   "name": "Michael Mccabe",
+   "minutes": 2,
+   "call": "Goalie Interference"
+  }
+ ],
+ "goalies": {
+  "vt": [
+   {
+    "num": "33",
+    "name": "Tucker Forrest",
+    "toi": "60:00",
+    "sa": 30,
+    "ga": 6,
+    "sv": 24,
+    "result": "L"
+   }
+  ],
+  "opp": [
+   {
+    "num": "31",
+    "name": "Eric Buchholz",
+    "toi": "60:00",
+    "sa": 41,
+    "ga": 4,
+    "sv": 37,
+    "result": "W"
+   }
+  ]
+ },
+ "skaters": {
+  "vt": [
+   {
+    "num": "2",
+    "name": "Bryan Rice",
+    "pos": "D",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "3",
+    "name": "Ethan Garlock",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "6",
+    "name": "Justin Dantona",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "7",
+    "name": "Jackson Lages",
+    "pos": "D",
+    "g": 0,
+    "a": 3,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Zack Stewart",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "11",
+    "name": "Michael Mccabe",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "13",
+    "name": "Murphy Macleod",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "15",
+    "name": "Tyler Gordon",
+    "pos": "F",
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Hunter Day",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "21",
+    "name": "Gavin Nau",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "22",
+    "name": "Max Sullivan",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Albany Vaillant",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "25",
+    "name": "William Linardakis",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "26",
+    "name": "Chase Olszewski",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "27",
+    "name": "Dhruv Thakare",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "29",
+    "name": "Marshall Campbell",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "40",
+    "name": "Jackson Devivo",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 2
+   },
+   {
+    "num": "41",
+    "name": "Kam Khazai",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "42",
+    "name": "Ewan Andrew",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ],
+  "opp": [
+   {
+    "num": "2",
+    "name": "Tucker Forbes",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+   },
+   {
+    "num": "4",
+    "name": "Luke Artukovich",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 4
+   },
+   {
+    "num": "6",
+    "name": "Jake Meure",
+    "pos": "F",
+    "g": 2,
+    "a": 1,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "10",
+    "name": "Cory Mater",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "13",
+    "name": "Noah Takitani",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "16",
+    "name": "Makar Klochkov",
+    "pos": "F",
+    "g": 3,
+    "a": 1,
+    "pts": 4,
+    "pim": 0
+   },
+   {
+    "num": "19",
+    "name": "Griffin Anderson",
+    "pos": "F",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "20",
+    "name": "Quinton McElligott",
+    "pos": "D",
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+   },
+   {
+    "num": "23",
+    "name": "Brayden Waters",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "24",
+    "name": "Peyton Inks",
+    "pos": "F",
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 4
+   },
+   {
+    "num": "25",
+    "name": "Landen Reed",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "33",
+    "name": "Samuel Anderson",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "54",
+    "name": "Isaac Schuster",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "66",
+    "name": "Caden Hunter",
+    "pos": "F",
+    "g": 0,
+    "a": 3,
+    "pts": 3,
+    "pim": 0
+   },
+   {
+    "num": "75",
+    "name": "Sol Levy",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "86",
+    "name": "Timothy Mattingly",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "92",
+    "name": "Matthew Houle",
+    "pos": "D",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   },
+   {
+    "num": "98",
+    "name": "Karson Grainey",
+    "pos": "F",
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+   }
+  ]
+ }
+}
