@@ -64,7 +64,8 @@
 
   (async () => {
     const row = await gameRow().catch(() => ({}));
-    if (/^https?:\/\//i.test(row.highlights || '')) {
+    // Highlights are posted for home games only.
+    if (/^home$/i.test(row.location || '') && /^https?:\/\//i.test(row.highlights || '')) {
       document.querySelector('.report-score-card').insertAdjacentHTML('afterend',
         `<a class="box-highlights" href="${escape(row.highlights)}" target="_blank" rel="noopener noreferrer">▶ Watch highlights</a>`);
     }

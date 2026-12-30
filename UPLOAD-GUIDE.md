@@ -212,7 +212,7 @@ cd ~/Desktop/vt-hockey-app/server && GAME_DATE=2027-01-15 npm run obs -- d2 --dr
 ### After a game
 
 1. **Final score:** the game day starter fills this in on its own. If you did not use it, or scored by hand in the app, replace both `TBD`s in the games file.
-2. **Highlights:** paste the YouTube link at the very end of the game's line. It must start with `https://` and be a youtube.com or youtu.be link. Until then the app says "Highlights coming soon."
+2. **Highlights:** paste the YouTube link at the very end of the game's line. It must start with `https://` and be a youtube.com or youtu.be link. Until then the app says "Highlights coming soon." Highlights show for home games only.
 
 ```csv
 2027-01-15-ohio,1/15/27,Home,Ohio,5,2,,19:30,https://youtu.be/VIDEO_ID
