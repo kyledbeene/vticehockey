@@ -1,8 +1,3 @@
-Copy this file, rename it with lowercase hyphens, and change the fields below.
-
-Filename example:
-2026-09-12-season-opener.md
-
 ---
 title: Dave Standley Announced as ACCHL D2 All-Star Tour Coach
 category: ARTICLE
