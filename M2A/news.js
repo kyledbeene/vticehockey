@@ -19,9 +19,13 @@ function parseFrontMatter(markdown, filename) {
   const body = markdown.replace(/^---[\s\S]*?---/, '').replace(/^#\s+[^\n]+/, '').trim().replace(/[*_`]/g, '');
   return { category: fields.category || 'NEWS', title: fields.title || filename.replace(/\.md$/i, '').replace(/[-_]/g, ' '), summary: fields.summary || body.slice(0, 170), author: fields.author || '', date: fields.date || '', image: fields.image || '', filename, url: `article.html?article=${encodeURIComponent(filename)}` };
 }
+// Two renders can overlap (backup stories, then the real list) and their transitions may run
+// out of order, so each one draws whatever is newest.
+let latestArticles = [];
 function renderArticles(articles) {
+  latestArticles = articles;
   withViewTransition(() => {
-    if (grid) grid.innerHTML = articles.map((article, index) => `<article class="news-card${index === 0 ? ' featured' : ''}">${article.image ? `<img loading="lazy" decoding="async" class="news-card-image" src="${article.image}" alt="" />` : ''}<span class="card-number">${String(index + 1).padStart(2, '0')}</span><span class="card-tag">${article.category}</span><h2>${article.title}</h2><p>${article.summary}</p><a class="text-link" href="${article.url || `article.html?article=${encodeURIComponent(article.title)}`}">Read story <span>↗</span></a></article>`).join('');
+    if (grid) grid.innerHTML = latestArticles.map((article, index) => `<article class="news-card${index === 0 ? ' featured' : ''}">${article.image ? `<img loading="lazy" decoding="async" class="news-card-image" src="${article.image}" alt="" />` : ''}<span class="card-number">${String(index + 1).padStart(2, '0')}</span><span class="card-tag">${article.category}</span><h2>${article.title}</h2><p>${article.summary}</p><a class="text-link" href="${article.url || `article.html?article=${encodeURIComponent(article.title)}`}">Read story <span>↗</span></a></article>`).join('');
   });
   window.dispatchEvent(new CustomEvent('news:updated', { detail: articles }));
 }

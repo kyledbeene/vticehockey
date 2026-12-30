@@ -32,7 +32,6 @@ let gameLocation = 'TBD';
 let opponent = opponentKey.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ') || 'Opponent';
 const readableDate = gameDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).toUpperCase();
 
-function decodeContent(value) { return decodeURIComponent(escape(atob(value.replace(/\n/g, '')))); }
 function parseReport(markdown) {
   const match = markdown.match(/^---\s*([\s\S]*?)\s*---/);
   const fields = {};
@@ -97,10 +96,9 @@ async function loadScore() {
 function responseTextToRows(csv) { return csv.trim().split(/\r?\n/).slice(1).map(line => { const fields=[]; let field=''; let quoted=false; for (const character of line) { if (character === '"') quoted=!quoted; else if (character === ',' && !quoted) { fields.push(field.trim()); field=''; } else field+=character; } fields.push(field.trim()); return fields; }).filter(row => row[0]); }
 async function loadReport() {
   try {
-    const response = await fetch(`https://api.github.com/repos/${repository}/contents/${reportDirectory}/${encodeURIComponent(gameId)}.md`);
+    const response = await fetch(`https://raw.githubusercontent.com/${repository}/main/${reportDirectory}/${encodeURIComponent(gameId)}.md`, { cache: 'no-cache' });
     if (!response.ok) throw new Error('Report not found');
-    const detail = await response.json();
-    renderReport(parseReport(decodeContent(detail.content)));
+    renderReport(parseReport(await response.text()));
   } catch (error) {
     renderReport({ title: `${opponent} game report`, summary: 'The complete recap, final score, and game-day notes will be added here.', date: readableDate, body: '' });
   }

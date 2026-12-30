@@ -11,15 +11,13 @@ document.querySelector('#note-title').innerHTML = `${title.toUpperCase()} <em>NO
 async function loadNote() {
   try {
     if (!filename) throw new Error('Missing note filename');
-    const response = await fetch(`https://api.github.com/repos/${repository}/contents/${directory}`);
+    const response = await fetch('updates/site-files.json', { cache: 'no-cache' });
     if (!response.ok) throw new Error('Game notes unavailable');
-    const files = await response.json();
-    const note = files.find(file => file.name === filename && file.name.toLowerCase().endsWith('.pdf'));
-    if (!note) throw new Error('Game note not found');
+    if (!(await response.json()).d2.gameNotes.includes(filename)) throw new Error('Game note not found');
     const frame = document.createElement('iframe');
     frame.className = 'note-frame';
     frame.title = `${title} game notes`;
-    frame.src = note.download_url;
+    frame.src = `${directory}/${encodeURIComponent(filename)}`;
     document.querySelector('#note-container').replaceWith(frame);
     document.querySelector('.eyebrow').lastChild.textContent = ` ${date} / GAME NOTES`;
   } catch (error) {

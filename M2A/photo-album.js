@@ -35,10 +35,10 @@ async function downloadPhoto(button) {
 async function loadAlbumPhotos() {
 	if (!album) return;
 	try {
-		const response = await fetch(`https://api.github.com/repos/kyledbeene/vticehockey/contents/updates/d3/photos/${encodeURIComponent(album)}`);
+		const response = await fetch('../updates/site-files.json', { cache: 'no-cache' });
 		if (!response.ok) throw new Error('Album unavailable');
-		const files = await response.json();
-		const images = files.filter(file => file.type === 'file' && /\.(jpe?g|png|gif|webp)$/i.test(file.name));
+		const names = (await response.json()).d3.photos[album] || [];
+		const images = names.map(name => ({ name, download_url: `../updates/d3/photos/${encodeURIComponent(album)}/${encodeURIComponent(name)}` }));
 		const gallery = document.querySelector('.album-gallery');
 		if (images.length) gallery.innerHTML = images.map((image, index) => `<article class="album-item"><img class="album-photo" src="${escapeAttribute(image.download_url)}" alt="${escapeAttribute(albumNames[album] || album)} photo ${index + 1}" loading="lazy"><button class="album-download" type="button" data-download-url="${escapeAttribute(image.download_url)}" data-filename="${escapeAttribute(image.name)}" aria-label="Download ${escapeAttribute(image.name)}">Download</button></article>`).join('');
 	} catch (error) { console.info('Album photos are not available yet; showing the empty album state.'); }

@@ -31,7 +31,7 @@ To publish an article:
 3. Write the full article below the closing `---` line using Markdown.
 4. Add an optional `image:` field with a direct image URL.
 5. Upload or commit the new `.md` file to the repository's `updates/news` folder.
-6. Wait about a minute: a GitHub Action (`.github/workflows/news-index.yml`) rebuilds `updates/news/news-index.json` and adds the article to `sitemap.xml` automatically. Check the Actions tab if it doesn't appear.
+6. Wait about a minute: a GitHub Action (`.github/workflows/news-index.yml`) rebuilds `updates/news/news-index.json`, makes the article's own page in `stories/` (and `M2A/stories/`) so a shared link previews properly, and updates `sitemap.xml`. Share the address the News page opens. Check the Actions tab if it doesn't appear.
 7. Refresh the website. The News page caches the list for 5 minutes, so a hard refresh may be needed.
 
 The News page reads `updates/news/news-index.json`, not the `.md` files directly. If the Action is ever unavailable, run `python3 generate-news-index.py` locally and commit the changed `updates/news/news-index.json` and `sitemap.xml`.
@@ -40,11 +40,11 @@ Use `updates/news/ARTICLE-FORMAT.txt` for the field reference. The article date 
 
 ## Game notes
 
-Export the notes from Adobe as a PDF and upload the file to the `updates/d2/game-notes` folder in GitHub. Name it `YYYY-MM-DD-opponent.pdf`, such as `2026-09-11-nc-state.pdf`. The Game Notes page creates a tile automatically, sorted newest first, and opens the selected PDF in a shared viewer with an `All game notes` link.
+Export the notes from Adobe as a PDF and upload the file to the `updates/d2/game-notes` folder in GitHub. Name it `YYYY-MM-DD-opponent.pdf`, such as `2026-09-11-nc-state.pdf`. About a minute after the upload, the Game Notes page shows a tile, sorted newest first, and opens the selected PDF in a shared viewer with an `All game notes` link.
 
 ## Game photos
 
-Create one folder per game inside `updates/d2/photos` and name it `YYYY-MM-DD-opponent`, such as `2026-09-12-unc`. Put all JPG, JPEG, PNG, GIF, or WEBP images for that game inside the folder. Upload the folder to GitHub. The Photos page creates the album tile automatically, and the album page displays every image in the folder.
+Create one folder per game inside `updates/d2/photos` and name it `YYYY-MM-DD-opponent`, such as `2026-09-12-unc`. Put all JPG, JPEG, PNG, GIF, or WEBP images for that game inside the folder. Upload the folder to GitHub. About a minute after the upload, the Photos page shows the album tile, and the album page displays every image in the folder.
 
 ## Stats
 

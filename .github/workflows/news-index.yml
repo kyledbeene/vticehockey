@@ -1,14 +1,24 @@
 name: Update news index
 
-# Uploading or editing an article in updates/news/ rebuilds updates/news/news-index.json and adds the article to sitemap.xml.
+# Rebuilds what generate-news-index.py makes (news list, article pages, sitemap,
+# photo and game notes lists) when the files behind them change.
 on:
   push:
     branches: [main]
     paths:
       - 'updates/news/*.md'
+      - 'updates/*/photos/**'
+      - 'updates/*/game-notes/**'
+      - 'article.html'
+      - 'M2A/article.html'
+      - 'generate-news-index.py'
 
 permissions:
   contents: write
+
+# One at a time, so two uploads in a row don't collide.
+concurrency:
+  group: news-index
 
 jobs:
   update-index:
@@ -20,5 +30,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add updates/news/news-index.json sitemap.xml
-          git diff --cached --quiet || (git commit -m "Update news index and sitemap" && git push)
+          git add -A -- updates/news/news-index.json updates/site-files.json sitemap.xml stories M2A/stories
+          git diff --cached --quiet || (git commit -m "Update news index and sitemap" && git pull --rebase && git push)

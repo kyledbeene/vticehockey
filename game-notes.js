@@ -6,10 +6,9 @@ function dateFromFilename(filename) { const match = filename.match(/^(\d{4})-(\d
 function renderNotes(notes) { grid.innerHTML = notes.map(note => `<a class="note-card" href="note-viewer.html?note=${encodeURIComponent(note.name)}"><small>${dateFromFilename(note.name)}</small><small>PDF</small><h2>${titleFromFilename(note.name)}</h2><span class="text-link">Open game notes <span>↗</span></span></a>`).join(''); }
 async function loadNotes() {
   try {
-    const response = await fetch(`https://api.github.com/repos/${repository}/contents/${directory}`);
-    if (!response.ok) throw new Error('Game notes folder unavailable');
-    const files = await response.json();
-    const notes = files.filter(file => file.type === 'file' && file.name.toLowerCase().endsWith('.pdf')).sort((first, second) => second.name.localeCompare(first.name));
+    const response = await fetch('updates/site-files.json', { cache: 'no-cache' });
+    if (!response.ok) throw new Error('Game notes list unavailable');
+    const notes = (await response.json()).d2.gameNotes.map(name => ({ name })).sort((first, second) => second.name.localeCompare(first.name));
     if (notes.length) renderNotes(notes);
   } catch (error) { console.info('Game notes are not available yet; showing the upload prompt.'); }
 }

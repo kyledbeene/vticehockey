@@ -30,10 +30,9 @@ function populateYearFilter() {
 
 async function loadAlbums() {
   try {
-    const response = await fetch(`https://api.github.com/repos/${repository}/contents/${directory}`);
-    if (!response.ok) throw new Error('Photo folder unavailable');
-    const files = await response.json();
-    const albums = files.filter(file => file.type === 'dir').sort((first, second) => second.name.localeCompare(first.name));
+    const response = await fetch('updates/site-files.json', { cache: 'no-cache' });
+    if (!response.ok) throw new Error('Photo list unavailable');
+    const albums = Object.keys((await response.json()).d2.photos).sort().reverse().map(name => ({ name }));
     if (albums.length) renderAlbums(albums);
   } catch (error) { console.info('GitHub photo albums are not available yet; showing local albums.'); }
   populateYearFilter();
